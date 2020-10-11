@@ -1,8 +1,8 @@
 Escopo
 ---
 
-1. [HTML, CSS e Javascript](#html-css-e-js)
-2. [História do PHP](#História do PHP)
+1. [Características da linguagem PHP](#Características-da-linguagem-PHP)
+2. [História do PHP](#História-do-PHP)
 3. [teste](#teste)
 
 
@@ -38,7 +38,7 @@ g
 g
 g
 
-## Html, Css e Javascript
+## Características da linguagem PHP
 ## teste
 
 
