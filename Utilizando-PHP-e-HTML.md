@@ -1,10 +1,9 @@
-# Utilizando PHP e HTML
-
-Códigos PHP podem ser utilizados dentro de um código HTML utilizando a tag `<?php` para iniciar o código e `?>` para finalizar o código.
+Códigos PHP podem ser utilizados dentro de um código HTML utilizando as tags `<?php` ou `<?=` para iniciar o código e `?>` para finalizar o código.
 
 _Exemplo:_
 
-`<html>
+```
+<html>
 <head>
 </head>
 <body>
@@ -14,7 +13,21 @@ _Exemplo:_
         echo "minha linha php";
     ?>
 </body>
-</html>`
+</html>
+```
 
+Códigos HTML podem ser utilizado dentro do PHP.
 
+_Exemplo:_
+
+```
+<?php
+echo 'Olá';
+echo '<small>';
+echo ' Mundo!';
+echo '</small>';
+?>
+
+<?= "<div> Outra forma de me 'expressar'! </div>"  ?>
+```
 
