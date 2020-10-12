@@ -1,9 +1,12 @@
+## PHP Fundamentos
+
+
 Escopo
 ---
 
-1. [Características da linguagem PHP](#Características-da-linguagem-PHP)
-2. [História do PHP](#História-do-PHP)
-3. [Vantagens de se trabalhar com PHP](#Vantagens-de-se-trabalhar-com-PHP)
+Item | Descrição | Link 
+-------------- | ------ | ------ 
+  01 | Sintaxe Básica | Seguir | 
 
 
 
