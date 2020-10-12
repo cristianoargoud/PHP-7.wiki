@@ -10,6 +10,7 @@ Aula | Item | Sub-Item  | Link
   02 | Construtores | Palavras Reservadas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Construtores) | 
   03 | PHP e HTML | Utilizando PHP e HTML | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Utilizando-PHP-e-HTML) | 
   04 | Tipos Básicos | Tipos Básicos | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
+  05 | Variáveis | Variáveis | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
 
