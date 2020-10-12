@@ -134,3 +134,5 @@ _Segue as regras:_
    echo '<br>' . var_dump((bool) "false"); //verdadeiro
 ```
 
+[VOLTAR](.)
+
