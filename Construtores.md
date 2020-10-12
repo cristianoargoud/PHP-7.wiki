@@ -16,6 +16,10 @@ final | finally (a partir do PHP 5.5) | for | foreach | function
 global | goto (a partir do PHP 5.3) | if | implements | include
 include_once | instanceof | insteadof (a partir do PHP 5.4) | interface | isset()
 list() | namespace (a partir do PHP 5.3) | new | or | print
+private | protected | public | require | require_once
+return | static | switch | throw | trait (a partir do PHP 5.4)
+try | unset() | use | var | while
+xor | yield (a partir do PHP 5.5) | | |
 
 
 
