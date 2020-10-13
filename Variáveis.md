@@ -1,7 +1,6 @@
 ## Declaração de Variáveis
 
 As variáveis do PHP iniciam com o simbolo de dolar `$`.
-Para atribuir um valor a uma variável utiliza-se o simbolo igual `=`.
 
 _Exemplo:_
 
@@ -48,15 +47,79 @@ _Exemplo:_
    echo '<br>' . $variavel; // Agora sou uma string!
 ```
 
-// Nomes de variável
-$var = 'valida';
-$var2 = 'valida';
-$VAR3 = 'valida';
-$_var_4 = 'valida';
-$vâr5 = 'valida'; // evitar!
-// $6var = 'invalida';
-// $%var7 = 'invalida';
-// $var8% = 'invalida';
+## Os nomes das Variáveis segue algumas regras são elas:
 
-echo '<br>';
-var_dump($_SERVER["HTTP_HOST"]);
+_Exemplo:_
+
+```
+<?php
+   // Nomes de variável
+   $var = 'valida';
+   $var2 = 'valida';
+   $VAR3 = 'valida';
+   $_var_4 = 'valida';
+   $vâr5 = 'valida'; // evitar!
+   // $6var = 'invalida';
+   // $%var7 = 'invalida';
+   // $var8% = 'invalida';
+```
+
+## O PHP possui algumas variáveis pré-definidas são elas:
+
+Para maiores informações acessar o link [Variáveis pré-definidas](https://www.php.net/manual/pt_BR/reserved.variables.php) no manual do PHP.
+
+| Variável | Descrição |
+| ---- | ---- |
+| Superglobais | Superglobais são variáveis nativas que estão sempre disponíveis em todos escopos
+| $GLOBALS | Referencia todas variáveis disponíveis no escopo global
+| $_SERVER | Informação do servidor e ambiente de execução
+| $_GET | HTTP GET variáveis
+| $_POST | HTTP POST variables
+| $_FILES | HTTP File Upload variáveis
+| $_REQUEST | Variáveis de requisição HTTP
+| $_SESSION | Variáveis de sessão
+| $_ENV | Environment variables
+| $_COOKIE | HTTP Cookies
+| $php_errormsg | A mensagem de erro anterior
+| $HTTP_RAW_POST_DATA | Informação não-tratada do POST
+| $http_response_header | Cabeçalhos de resposta HTTP
+| $argc | O número de argumentos passados para o script
+| $argv | Array de argumentos passados para o script
+
+## Atribuições de Variáveis:
+Para `atribuir` um valor a uma variável utiliza-se o simbolo igual `=`.
+
+* Atribuição Simples: `$numero = 10;`
+
+Para `subtrair` um valor a uma variável utiliza-se o simbolo menos `-`.
+
+* Atribuição de Subtração :
+    * (Binária): `$numero = $numero - 3;`
+    * (Unária pós fixada):  `$numero--;`  //$numero = $numero - 1
+    * (Unária pré fixada):  `--$numero;`  //$numero = $numero - 1
+    * (Subtrativa):  `$numero -= 5;`  //$numero = $numero - 5
+
+
+Para `somar` um valor a uma variável utiliza-se o simbolo mais `+`.
+
+* Atribuição de Adição :
+    * (Binária): `$numero = $numero + 1.5;`
+    * (Unária pós fixada):  `$numero++;`  //$numero = $numero + 1
+    * (Unária pré fixada):  `++$numero;`  //$numero = $numero + 1 
+    * (Aditiva):  `$numero += 5;` //$numero = $numero + 5 
+
+Para `multiplicar` um valor de uma variável utiliza-se o simbolo asterisco `*`.
+
+* Atribuição de Multiplicação :
+    * (Binária): `$numero = $numero * 2;`
+    * (Multiplicativa):  `$numero *= 5;` //$numero = $numero * 5 
+
+Para `dividir` um valor de uma variável utiliza-se o simbolo `/`.
+
+* Atribuição de Divisão :
+    * (Binária): `$numero = $numero / 2;`
+    * `$numero /= 5;` //$numero = $numero / 5; 
+
+Atribuir um valor padrão caso a variável não seja setada
+
+* Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
