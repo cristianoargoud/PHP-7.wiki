@@ -145,3 +145,48 @@ _Exemplo 2:_
    echo "<br>Eu tenho 5 {$objeto}s.";  //Eu tenho 5 canetas
    echo "<br>Eu tinha 5 { $objeto}s mas perdi 3 {$objeto }s";  //Eu tinha 5 { caneta}s mas perdi 3 canetas
 ```
+
+## Variáveis Variáveis:
+As vezes, é conveniente possuir variáveis com nomes variáveis. Isto é, o nome de uma variável que pode ser definido e utilizado dinamicamente. Uma variável normal é definida com uma instrução como:
+
+
+_Exemplo 1:_
+
+```
+<?php
+
+$a = 'valorA';
+$$a = 'valorAA';
+echo "$a {$$a} ${$a} $valorA"; //valorA valorAA valorAA
+
+echo '<br>';
+$epa = 'opa';
+$opa = 'vish';
+$vish = 'eita!!!!';
+echo "$epa {$$epa} {$$$epa}"; //opa vish eita!!!
+```
+
+## Variáveis por Referência:
+Valores por referência aproveitam o mesmo espaço reservado de uma variável já existente: 
+
+_Exemplo 1:_
+
+```
+<?php
+$variavel = 'valor inicial';
+
+// Atribuição por Valor
+$variavelValor = $variavel;
+echo $variavelValor;  //valor inicial
+$variavelValor = 'novo valor';
+echo $variavel;  // valor inicial
+echo $variavelValor;  //novo valor
+
+// Atribuição por Referência
+$variavelReferencia = &$variavel;
+$variavelReferencia = 'mesma referencia';
+
+echo $variavel;  // mesma referencia
+echo $variavelReferencia; //mesma referencia
+
+```
