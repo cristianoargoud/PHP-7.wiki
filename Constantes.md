@@ -37,6 +37,6 @@ O PHP fornece um grande número de [constantes predefinidas](https://www.php.net
 
 Há nove constantes mágicas, que mudam dependendo de onde são utilizadas. Por exemplo, o valor de __LINE__ depende da linha em que é utilizada em seu script. Todas essas constantes "mágicas" são resolvidas em tempo de compilação, ao contrário das constantes regulares que são resolvidas em tempo de execução. Essas constantes especiais são case-insentitive e estão descritas a seguir:
 
-Acesse o link [Constante Mágicas](https://www.php.net/manual/pt_BR/language.constants.predefined.php) para maiores detalhes:
+Acesse o link [Constantes Mágicas](https://www.php.net/manual/pt_BR/language.constants.predefined.php) para maiores detalhes:
 
 [VOLTAR](.)
