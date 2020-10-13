@@ -123,3 +123,25 @@ Para `dividir` um valor de uma variável utiliza-se o simbolo `/`.
 Atribuir um valor padrão caso a variável não seja setada
 
 * Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
+
+## Interpolação de Variáveis:
+Para interpolar uma variável utiliza-se as aspas duplas `"`.
+No valor das variáveis é aconselhável utilizar chaves `{ }`.
+
+_Exemplo 1:_
+
+```
+<?php
+   $numero = 10;
+   echo "A sua nota é: $numero";    //A sua nota é: 10
+```
+
+_Exemplo 2:_
+
+```
+<?php
+   $objeto = 'caneta';
+   echo "<br>Eu tenho 5 $objetos";   //Eu tenho 5
+   echo "<br>Eu tenho 5 {$objeto}s.";  //Eu tenho 5 canetas
+   echo "<br>Eu tinha 5 { $objeto}s mas perdi 3 {$objeto }s";  //Eu tinha 5 { caneta}s mas perdi 3 canetas
+```
