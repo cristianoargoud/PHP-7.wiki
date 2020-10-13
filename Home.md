@@ -11,6 +11,7 @@ Aula | Item | Sub-Item  | Link
   03 | PHP e HTML | Utilizando PHP e HTML | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Utilizando-PHP-e-HTML) | 
   04 | Tipos Básicos | Tipos Básicos | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
   05 | Variáveis | Variáveis | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
+  06 | Constantes | Constantes | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
 
