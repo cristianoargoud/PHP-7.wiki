@@ -37,9 +37,6 @@ _Exemplo:_
 
 
 ## Variáveis em PHP não são fracamente tipadas, desta forma o valor e o tipo pode ser modificado a qualquer momento.
-* São sensíveis à letra, ou seja, $Valor é diferente de $valor.
-* Um nome de variável válido deve iniciar com um sublinhado OU uma letra, nunca deve ser iniciado com um número ou caractere especial.
-* Seguindo as regras acima, são válidos caracteres de a-z, números e caracteres das tabelas ASCII de 128 a 255.
 
 _Exemplo:_
 
@@ -51,6 +48,9 @@ _Exemplo:_
 ```
 
 ## Os nomes das Variáveis segue algumas regras são elas:
+* São sensíveis à letra, ou seja, $Valor é diferente de $valor.
+* Um nome de variável válido deve iniciar com um sublinhado OU uma letra, nunca deve ser iniciado com um número ou caractere especial.
+* Seguindo as regras acima, são válidos caracteres de a-z, números e caracteres das tabelas ASCII de 128 a 255.
 
 _Exemplo:_
 
