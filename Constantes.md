@@ -1,0 +1,39 @@
+Constantes são variáveis que não podem ser alteradas, segue algumas regras para criação de constantes:
+
+* Utilize a função `define()`.
+* Utilizar letras maiúsculas separadas por underline `_`.
+* A referência a constante não deve possuir um `$` antes do nome.
+
+_Exemplo:_
+
+```
+define('TAXA_DE_JUROS', 5.9);
+echo TAXA_DE_JUROS;
+```
+
+* É possível utilizar a palavra `const` para criação de constantes. 
+* Constantes não podem receber variáveis utilizando a palavra `const`.
+
+_Exemplo:_
+
+```
+const NOVA_TAXA = 2.5;
+echo NOVA_TAXA;
+```
+
+* Para atribuir variáveis a uma Constante deve-se utilizar o `define()`.
+
+ _Exemplo:_
+
+```
+$valorVariavel = 2.8;
+define('NOVISSIMA_TAXA', $valorVariavel);
+echo NOVISSIMA_TAXA;
+```
+
+# Constantes Mágicas
+
+O PHP fornece um grande número de [constantes predefinidas](https://www.php.net/manual/pt_BR/reserved.constants.php) para qualquer script que execute. A maioria dessas constantes, entretanto, são criadas por várias extensões, e estarão presentes somente quando essas extensões estiverem disponíveis, tanto por carregamento dinâmico quanto por compilação direta.
+
+Há nove constantes mágicas, que mudam dependendo de onde são utilizadas. Por exemplo, o valor de __LINE__ depende da linha em que é utilizada em seu script. Todas essas constantes "mágicas" são resolvidas em tempo de compilação, ao contrário das constantes regulares que são resolvidas em tempo de execução. Essas constantes especiais são case-insentitive e estão descritas a seguir:
+
