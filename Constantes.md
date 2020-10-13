@@ -13,6 +13,7 @@ echo TAXA_DE_JUROS;
 
 * É possível utilizar a palavra `const` para criação de constantes. 
 * Constantes não podem receber variáveis utilizando a palavra `const`.
+* Não é possível declarar Constantes dentro de outros `escopos` utilizando a palavra `const` .
 
 _Exemplo:_
 
