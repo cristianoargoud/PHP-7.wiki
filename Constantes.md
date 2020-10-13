@@ -31,9 +31,12 @@ define('NOVISSIMA_TAXA', $valorVariavel);
 echo NOVISSIMA_TAXA;
 ```
 
-# Constantes Mágicas
+## Constantes Mágicas
 
 O PHP fornece um grande número de [constantes predefinidas](https://www.php.net/manual/pt_BR/reserved.constants.php) para qualquer script que execute. A maioria dessas constantes, entretanto, são criadas por várias extensões, e estarão presentes somente quando essas extensões estiverem disponíveis, tanto por carregamento dinâmico quanto por compilação direta.
 
 Há nove constantes mágicas, que mudam dependendo de onde são utilizadas. Por exemplo, o valor de __LINE__ depende da linha em que é utilizada em seu script. Todas essas constantes "mágicas" são resolvidas em tempo de compilação, ao contrário das constantes regulares que são resolvidas em tempo de execução. Essas constantes especiais são case-insentitive e estão descritas a seguir:
 
+Acesse o link [Constante Mágicas](https://www.php.net/manual/pt_BR/language.constants.predefined.php) para maiores detalhes:
+
+[VOLTAR](.)
