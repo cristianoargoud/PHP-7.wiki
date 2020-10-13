@@ -11,7 +11,7 @@ Aula | Item | Sub-Item  | Link
   03 | PHP e HTML | Utilizando PHP e HTML | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Utilizando-PHP-e-HTML) | 
   04 | Tipos Básicos |  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
   05 | Variáveis |  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
-  06 | Constantes | define() const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
+  06 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
   07 | Comentários | 1 Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
