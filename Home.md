@@ -4,7 +4,7 @@
 Escopo
 ---
 
-Aula | Item | Sub-Item  | Link 
+Item | Tópico | Descrição  | Link 
 -------------- | ------ | ------ | ------
   01 | Básico | Sintaxe Básica | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Sintaxe-B%C3%A1sica) | 
   02 | Construtores | Palavras Reservadas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Construtores) | 
