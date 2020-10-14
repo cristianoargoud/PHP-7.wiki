@@ -9,8 +9,7 @@ _Exemplo:_
 ```
 $lista = array(1, 2, 3.4, "texto");
 var_dump($lista); //  array(4) { [0]=> int(1)    [1]=> int(2)    [2]=> float(3.4)    [3]=> string(5) "texto" } 
-echo '<br>';
-print_r($lista); //   Array ( [0] => 1     [1] => 2     [2] => 3.4    [3] => texto ) 
+print_r($lista);  //   Array ( [0] => 1     [1] => 2     [2] => 3.4    [3] => texto ) 
 ```
 
 ## Inspecionando Array pelos Indices:
@@ -23,11 +22,61 @@ _Exemplo:_
 $lista = array(1, 2, 3.4, "texto");
 $lista[0] = 1234;  //Alterando o valor da Array
 print_r($lista); // Array ( [0] => 1234    [1] => 2    [2] => 3.4    [3] => texto )
-echo '<br>' . $lista[0]; // 1234
-echo '<br>' . $lista[1]; // 2
-echo '<br>' . $lista[2]; // 3.4
-echo '<br>' . $lista[3]; // Texto
-echo '<br>' . $lista[4]; // NULL  (Este índice não existe retornando Nulo) 
+echo $lista[0]; // 1234
+echo $lista[1]; // 2
+echo $lista[2]; // 3.4
+echo $lista[3]; // Texto
+echo $lista[4]; // NULL  (Este índice não existe retornando Nulo) 
+```
+
+## Arrays como Mapa:
+* Para criar arrays como Mapa se utiliza o padrão `Chave => Valor` e uma virgula `,`  para separar os elementos.
+
+_Exemplo:_
+
+```
+$dados = array(
+    "idade" => 25,
+    "cor" => "verde",
+    "peso" => 49.8
+);
+print_r($dados); // Array ( [idade] => 25    [cor] => verde     [peso] => 49.8 ) 
+```
+
+## Inspecionando Array pelas chaves:
+
+_Exemplo:_
+
+```
+echo $dados["idade"];
+echo $dados["cor"];
+echo $dados["peso"];
+```
+
+## Mesclando Arrays Indexadas com Arrays de Mapa:
+* Dica: Não é aconselhável utilizar este método pois ele torna o código muito confuso!!!
+
+_Exemplo:_
+
+```
+$lista = array(
+    "a",
+    "cinco" => "b",
+    "c",
+    8 => "d",
+    "e",
+    6 => "f",
+    "g",
+    8 => "h"
+);
+print_r($lista); // Array ( [0] => a
+                 //         [cinco] => b 
+                 //         [1] => c 
+                 //         [8] => h 
+                 //         [9] => e 
+                 //         [6] => f 
+                 //         [10] => g 
+                 //       )
 ```
 
 
