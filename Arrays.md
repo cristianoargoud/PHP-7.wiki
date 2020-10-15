@@ -268,5 +268,25 @@ print_r($dados);  // Array ( [0] => Array ( [nome] => Roberto
                   //       ) 
 ```
 
+## Arrays Constantes
+* Arrays constantes não podem ter seus valores alterados.
+
+_Exemplo:_
+
+```
+//Arrays de Indices
+const FRUTAS = array('Laranja', 'Abacaxi');
+echo FRUTAS[0]; // Laranja
+
+//Arrays de Chaves
+const CARROS = ["Fiat" => "Uno", "Ford" => "Fiesta"];
+echo CARROS["Fiat"]; // Uno
+
+//Utilizando o define() para criação
+define('CIDADES', array('Belo Horizonte', 'Recife'));
+echo CIDADES[1]; //Recife
+```
+
+
 
 [VOLTAR](.)
