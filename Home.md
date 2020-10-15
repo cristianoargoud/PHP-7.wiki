@@ -12,7 +12,7 @@ Item | Tópico | Descrição  | Link
   04 | Tipos Básicos | Valores Literais, Inteiro, Flutuante, String, Concatenação, Boolean, Conversões  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
   05 | Variáveis | Declaração, atribuições, interpolação, referência | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
   06 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
-  07 | Comentários | 1 Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
+  07 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
   08 | Arrays | Declaração, Indice, Mapa, Interpolação, Merge, Remoção, Multidimensional | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Arrays) | 
 
 
