@@ -10,10 +10,11 @@ Item | Tópico | Descrição  | Link
   02 | Construtores | Palavras Reservadas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Construtores) | 
   03 | PHP e HTML | Utilizando PHP e HTML | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Utilizando-PHP-e-HTML) | 
   04 | Tipos Básicos | Valores Literais, Inteiro, Flutuante, String, Concatenação, Boolean, Conversões  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
-  05 | Variáveis | Declaração, atribuições, interpolação, referência | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
-  06 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
-  07 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
-  08 | Arrays | Declaração, Indice, Mapa, Interpolação, Merge, Remoção, Multidimensional | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Arrays) | 
+  05 | Operações Aritiméticas | Soma, Subtração, Divisão, Multiplicação, Arrendondamento, Resto da Divisão, Potência, Inteiro da Divisão | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Opera%C3%A7%C3%B5es-Aritm%C3%A9ticas) | 
+  06 | Variáveis | Declaração, atribuições, interpolação, referência | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
+  07 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
+  08 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
+  09 | Arrays | Declaração, Indice, Mapa, Interpolação, Merge, Remoção, Multidimensional | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Arrays) | 
 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
