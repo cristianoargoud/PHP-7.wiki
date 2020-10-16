@@ -47,7 +47,7 @@ _Exemplo:_
    echo '<br>' . $variavel; // Agora sou uma string!
 ```
 
-## Os nomes das Variáveis segue algumas regras são elas:
+## Os nomes das Variáveis seguem algumas regras são elas:
 * São sensíveis à letra, ou seja, $Valor é diferente de $valor.
 * Um nome de variável válido deve iniciar com um sublinhado OU uma letra, nunca deve ser iniciado com um número ou caractere especial.
 * Seguindo as regras acima, são válidos caracteres de a-z, números e caracteres das tabelas ASCII de 128 a 255.
