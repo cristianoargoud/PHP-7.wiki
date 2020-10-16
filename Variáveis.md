@@ -131,8 +131,6 @@ Para atribuir por `Potência` utiliza-se o simbolo `**=`.
 
 * (Potência): `$numero **= 4;`  //256
 
-
-
 ## Atribuir um valor padrão caso a variável não seja setada
 
 * Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
