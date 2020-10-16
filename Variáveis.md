@@ -121,9 +121,19 @@ Para `dividir` um valor de uma variável utiliza-se o simbolo `/`.
 
 * Atribuição de Divisão :
     * (Binária): `$numero = $numero / 2;`
-    * `$numero /= 5;` //$numero = $numero / 5; 
+    * (Divisiva) `$numero /= 5;` //$numero = $numero / 5; 
 
-Atribuir um valor padrão caso a variável não seja setada
+Para atribuir por `Módulo` utiliza-se o simbolo `%=`.
+
+* (Módulo): `$numero %= 6;`  //4
+
+Para atribuir por `Potência` utiliza-se o simbolo `**=`.
+
+* (Potência): `$numero **= 4;`  //256
+
+
+
+## Atribuir um valor padrão caso a variável não seja setada
 
 * Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
 
