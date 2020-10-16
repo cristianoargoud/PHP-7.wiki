@@ -1,3 +1,5 @@
+# Operações Aritméticas
+
 ## Operações de Soma
 * Para realizar operações de soma utiliza-se o operador `+`.
 
