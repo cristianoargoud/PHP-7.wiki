@@ -36,7 +36,7 @@ _Exemplo:_
 ```
 
 
-## Variáveis em PHP não são fracamente tipadas, desta forma o valor e o tipo pode ser modificado a qualquer momento.
+## Variáveis em PHP são fracamente tipadas, desta forma o valor e o tipo pode ser modificado a qualquer momento.
 
 _Exemplo:_
 
