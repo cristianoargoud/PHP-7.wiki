@@ -193,6 +193,25 @@ _Exemplo:_
 var_dump(!true);  // bool(false)
 ```
 
+# Operador Ternário
+* O operador ternário é representado pelo simbolo de `?` para o "VERDADEIRO"  e `:` para "FALSE".   
+
+_Exemplo:_
+
+```
+//Bloco IF/ELSE para exemplificar o operador ternário
+$idade = 17;
+if($idade >= 18) {
+    $status = 'Maior de idade';
+} else {
+    $status = 'Menor de idade';
+}
+
+//Operador ternário
+$status = $idade >= 18 ? 'Maior de idade' : 'Menor de idade';
+echo "$status<br>";
+```
+
 # Tabela Verdade
 
 ## Operador lógico "E"  `&&`  `AND`
