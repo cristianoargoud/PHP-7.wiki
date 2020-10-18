@@ -10,7 +10,7 @@ Item | Tópico | Descrição  | Link
   02 | Construtores | Palavras Reservadas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Construtores) | 
   03 | PHP e HTML | Utilizando PHP e HTML | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Utilizando-PHP-e-HTML) | 
   04 | Tipos Básicos | Valores Literais, Inteiro, Flutuante, String, Concatenação, Boolean, Conversões  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tipos-B%C3%A1sicos) | 
-  05 | Operadores | Soma, Subtração, Divisão, Multiplicação, Arrendondamento, Resto da Divisão, Potência, Inteiro da Divisão, Resto da divisão, Elevado na potência, Precedência, Comparação, Lógico, Tabela Verdade | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Operadores) | 
+  05 | Operadores | Soma, Subtração, Divisão, Multiplicação, Arrendondamento, Resto da Divisão, Potência, Inteiro da Divisão, Resto da divisão, Elevado na potência, Precedência, Comparação, Concatenação, Lógico, Tabela Verdade | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Operadores) | 
   06 | Variáveis | Declaração, Atribuições, Interpolação, Referência, Comparações | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Vari%C3%A1veis) | 
   07 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
   08 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
