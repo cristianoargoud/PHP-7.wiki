@@ -15,6 +15,7 @@ Item | Tópico | Descrição  | Link
   07 | Constantes | define(), const | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Constantes) | 
   08 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
   09 | Arrays | Declaração, Indice, Mapa, Interpolação, Merge, Remoção, Multidimensional | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Arrays) | 
+  10 | Condicionais | If Else, Elseif, Switch | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Condicionais) | 
 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
