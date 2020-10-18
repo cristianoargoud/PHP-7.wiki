@@ -1,4 +1,4 @@
-# Operações Aritméticas
+# Operadores Aritméticos
 
 ## Operações de Soma
 * Para realizar operações de soma utiliza-se o operador `+`.
@@ -81,6 +81,137 @@ echo 4 ** 2;  //16
 //  +
 //  -
 ```
+
+# Operadores de Comparação
+* Operadores de comparação sempre retornam um valor `boolean`.
+
+## Operador de Igualdade `==`
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a == $b); // bool(false)
+```
+
+## Operador de Igualdade  **Estrita**  `===`
+* Este operador compara também os tipos de variáveis.
+
+_Exemplo:_
+
+```
+$d = 10;
+$e = "10";
+var_dump($a === $b); // bool(false)
+```
+
+
+## Operadores de Diferença `!=`  ou `<>`
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a != $b); // bool(true)
+var_dump($a <> $b); // bool(true)
+```
+
+## Operador de Diferença  **Estrita**  `!==`
+* Este operador compara também os tipos de variáveis.
+
+_Exemplo:_
+
+```
+$d = 10;
+$e = "10";
+var_dump($a !== $b); // bool(true)
+```
+
+
+## Operador de comparação "Menor que"  `<`  
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a < $b); // bool(true)
+```
+
+## Operador de comparação "Maior que"  `>`  
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a > $b); // bool(false)
+```
+
+## Operador de comparação "Menor ou Igual"  `<=`  
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a <= $b); // bool(true)
+```
+
+## Operador de comparação "Maior ou Igual"  `>=`  
+
+_Exemplo:_
+
+```
+$a = 10;
+$b = 20;
+var_dump($a >= $b); // bool(false)
+```
+
+# Operadores Lógicos
+
+## Operador lógico de "Negação"  `!=`
+* O operador de negação inverte o valor lógico   
+
+_Exemplo:_
+
+```
+var_dump(!true);  // bool(false)
+```
+
+# Tabela Verdade
+
+## Operador lógico "E"  `&&`  `AND`
+
+| A |  | B |  |  |
+| ---- | ---- | ---- | ---- | ---- |
+| V | && | V | = | V |
+| V | && | F | = | F |
+| F | && | V | = | F |
+| F | && | F | = | F |
+
+
+## Operador lógico "OU"  `||`  `OR`
+
+| A |  | B |  |  |
+| ---- | ---- | ---- | ---- | ---- |
+| V | \|\| | V | = | V |
+| V | \|\| | F | = | v |
+| F | \|\| | V | = | v |
+| F | \|\| | F | = | F |
+
+
+## Operador lógico "(OU Exclusivo)"  `!=`  `XOR`
+
+| A |  | B |  |  |
+| ---- | ---- | ---- | ---- | ---- |
+| V | != | V | = | F |
+| V | != | F | = | v |
+| F | != | V | = | v |
+| F | != | F | = | F |
+
 
 
 [VOLTAR](.)
