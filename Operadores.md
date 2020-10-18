@@ -82,6 +82,18 @@ echo 4 ** 2;  //16
 //  -
 ```
 
+# Operador de Concatenação
+* Para concatenar valores utiliza-se o sinal de ponto `.`
+
+_Exemplo:_
+
+```
+$Texto1 = "Meu";
+$Texto2 =  "Concatenado";
+echo $Texto1 . " Texto " . C$Texto2;
+```
+
+
 # Operadores de Comparação
 * Operadores de comparação sempre retornam um valor `boolean`.
 
