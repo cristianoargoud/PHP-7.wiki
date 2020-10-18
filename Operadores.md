@@ -90,7 +90,7 @@ _Exemplo:_
 ```
 $Texto1 = "Meu";
 $Texto2 =  "Concatenado";
-echo $Texto1 . " Texto " . C$Texto2;
+echo $Texto1 . " Texto " . $Texto2;
 ```
 
 
