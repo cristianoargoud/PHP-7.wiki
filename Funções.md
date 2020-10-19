@@ -121,6 +121,72 @@ echo saudacao('Sr', 'Professor');  ////Bem Vindo, Sr Professor!
 
 ```
 
+## Declarando Tipos nos Argumentos
+
+_Exemplo:_
+
+```
+//Definindo tipos de parametros como inteiros
+function somar(int $a, int $b) {
+    echo "somando $a + $b = ";
+    return $a + $b;
+}
+
+echo somar(1, 2) . '<br>';   // somando 1 + 2 = 3
+echo somar(1.7, 2.5) . '<br>';  // somando 1 + 2 = 3
+echo somar(1, '4dois') . '<br>'; // somando 1 + 4 = 5
+```
+
+## Declarando Tipo de Retorno
+
+_Exemplo:_
+
+```
+//define o retorno como inteiro
+function somar($a, $b): int {
+    return $a + $b;    
+}
+
+echo somar(1, 2) ;  // 3
+echo somar(1.7, 2.5) ; // 4
+echo somar(1, '4dois') ; //5
+```
+
+## Funções Anônimas
+* Funções Anônimas são definidas sem nome.
+* A função Anônima é atribuída a uma variável.
+
+_Exemplo:_
+
+```
+//Função Anonima
+$soma = function ($a, $b) {
+    return $a + $b;
+};
+
+echo $soma(1, 2); // 3
+```
+
+## Funções Anônimas como Parâmetro
+_Exemplo:_
+
+```
+//Função Anonima
+$soma = function ($a, $b) {
+    return $a + $b;
+};
+
+//função passado por Parâmetro
+function executar($a, $b, $op, $funcao) {
+    $resultado = $funcao($a, $b);
+    echo "$a $op $b = $resultado<br>";
+}
+
+executar(2, 3, '+', $soma ); // 2 + 3 = 5
+```
+
+
+
 
 
 [VOLTAR](.)
