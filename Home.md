@@ -16,6 +16,7 @@ Item | Tópico | Descrição  | Link
   08 | Comentários | Uma Linha e Multiplas Linhas | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Coment%C3%A1rios) | 
   09 | Arrays | Declaração, Indice, Mapa, Interpolação, Merge, Remoção, Multidimensional | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Arrays) | 
   10 | Condicionais | If Else, Elseif, Switch | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Condicionais) | 
+  11 | Estruturas de Repetição | While, Do While, Continue, Break, For, Foreach | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Estruturas-de-Repeti%C3%A7%C3%A3o) | 
 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
