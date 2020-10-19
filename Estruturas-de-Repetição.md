@@ -87,3 +87,81 @@ for(; $cont <= 15; ) {
 }
 ```
 
+## Laço FOREACH.
+* O laço é utilizado para percorrer todos os elementos de uma `Array`.
+
+### Percorrendo o `Valor` da Array
+
+_Exemplo:_
+
+```
+$array = [
+    1 => 'Domingo',
+    'Segunda',
+    'Terça',
+    'Quarta',
+    'Quinta',
+    'Sexta',
+    'Sábado'
+];
+
+foreach ($array as $valor) {
+    echo "$valor <br>";
+}
+```
+
+
+### Percorrendo a `Chave` e o `Valor` da Array
+
+_Exemplo:_
+
+```
+$array = [
+    1 => 'Domingo',
+    'Segunda',
+    'Terça',
+    'Quarta',
+    'Quinta',
+    'Sexta',
+    'Sábado'
+];
+
+foreach ($array as $indice => $valor) {
+    echo "$indice => $valor <br>";
+}
+```
+
+### Percorrendo elementos de uma Matriz.
+
+_Exemplo:_
+
+```
+$matrix = [
+    ['a', 'e', 'i', 'o', 'u'],
+    ['b', 'c', 'd']
+];
+
+foreach ($matrix as $linha) {
+    // echo "$linha <br>";
+    foreach($linha as $letra) {
+        echo "$letra ";
+    }
+    echo "<br>";
+}
+```
+
+### Percorrendo elementos de uma `Array` e alterando os valores por `Referência`.
+
+_Exemplo:_
+
+```
+$numeros = [1, 2, 3, 4, 5];
+//Atualiza os valores da Array pegando o endereço da variável
+foreach ($numeros as &$dobrar) {
+    $dobrar *= 2;
+    echo "$dobrar <br>";
+}
+```
+
+[VOLTAR](.)
+
