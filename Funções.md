@@ -186,7 +186,100 @@ executar(2, 3, '+', $soma ); // 2 + 3 = 5
 ```
 
 
+## Parâmetro `Callable` na função Anônima
+* Parâmetros definidos como `callable` aceitam tanto "Funções Anônimas" quanto "Funções Normais".
 
+_Exemplo:_
+
+```
+//função Anonima
+$soma1 = function ($a, $b) {
+    return $a + $b;
+};
+//função Comum
+function soma2($a, $b) {
+    return $a + $b;
+}
+//Passando o tipo Callable
+function executar1($a, $b, $op, callable $funcao) {
+    $resultado = $funcao($a, $b);
+    echo "$a $op $b = $resultado<br>";
+}
+
+executar1(2, 3, '+', $soma1 ); // 2 + 3 = 5
+executar1(4, 2, '+', soma2 );  // 4 + 2 = 8
+```
+
+## Parâmetro `Closure` na função Anônima
+* Parâmetros definidos como `closure`  só aceitam  "Funções Anônimas".
+
+_Exemplo:_
+
+```
+//função Anonima
+$soma1 = function ($a, $b) {
+    return $a + $b;
+};
+//Passando o tipo Callable
+function executar1($a, $b, $op, callable $funcao) {
+    $resultado = $funcao($a, $b);
+    echo "$a $op $b = $resultado<br>";
+}
+
+executar1(2, 3, '+', $soma1 ); // 2 + 3 = 5
+```
+
+
+## Função recursiva
+* Funções recursiva devem sempre ter uma `Condição de Parada`.
+
+_Exemplo:_
+
+```
+//Chamada de função recursiva
+function somaRecursivaUmAte($numero) {
+    //Condicao de parada
+    if($numero === 1) {
+        return 1;
+    } 
+    return $numero + somaRecursivaUmAte($numero -1 );
+}
+
+echo somaRecursivaUmAte(10) ; // 55
+```
+
+## Retornando uma Função 
+* Para se retornar uma função dentro de outra deve-se usar a palavra `use` para acessar as variáveis da função mais externa.
+* Após a chamada da função principal deve-se passar os parâmetros da função de retorno `()()`.
+
+_Exemplo:_
+
+```
+function soma($a) {
+    return function ($b) use ($a) {
+        return $a + $b ;
+    };
+}
+//Passando os dois parâmetros
+echo soma(3)(3); // 6
+```
+
+### Retornando uma Função com chamada mais tardia
+* Neste caso o retorno da função interna é chamada posteriormente em outra chamada
+
+_Exemplo:_
+
+```
+function soma($a) {
+    return function ($b) use ($a) {
+        return $a + $b ;
+    };
+}
+//Passando $a e retornando a segunda função para a variável
+$doisMais = soma(2);
+echo '<br>' . $doisMais(10);
+echo '<br>' . $doisMais(18);
+```
 
 
 [VOLTAR](.)
