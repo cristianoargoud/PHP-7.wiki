@@ -16,6 +16,28 @@ try {
    echo intdiv(7,0) ;
 } catch (Error $e) {
    echo "Ocorreu um erro !";
+   echo 'Erro: ' . $e->getMessage() . '<br>';
 }
 ```
 
+
+##  Criando "Exceptions" 
+* É possível criar exceções Próprias.
+* Para que uma exceção seja lançada é preciso utilizar a palavra `throw`.
+* É possível associar erros mais específicos com o "catch" ex: `DivisionByZeroError`.
+* A palavra `Throwable` é utilizada para erros mais genéricos caso não exista um tratamento mais específico.
+
+_Exemplo:_
+
+```
+try {
+    throw new Exception('Ocorreu um Erro de Exception!');
+    echo intdiv(7,0);
+} catch(DivisionByZeroError | Exception $e) {
+    echo 'Divisão por zero<br>';
+} catch(Throwable $e) {
+    echo 'Erro encontrado: ' . $e->getMessage() . '<br>';
+}
+```
+
+[VOLTAR](.)
