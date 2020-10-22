@@ -41,7 +41,56 @@ try {
 }  finally {
     echo 'Sempre executado!';
 }
+```
+
+
+##  Criando Erros Personalizados por "Exception"
+* É utilizado uma herança da classe "Exception"
+* Deve ser criado uma função de "construtora" da classe, os seguintes parâmetros foram criados:
+    * `$message`  - Uma mensagem.
+    * `$code` - Código da exceção.
+    * `$previous` -  Se a exceção não foi causada por outra exceção.
+* É utilizado o `throw new` para gerar uma exceção da classe personalizada.
+* Utilizado o `Try` e o `catch` para tratar a exceção.
+
+_Exemplo:_
 
 ```
+class FaixaEtariaException extends Exception {
+    public function __construct($message, $code = 0, $previous = null) {
+        //Reutilizou o construtor da Classe Pai  
+        parent::__construct($message, $code, $previous);
+    }
+}
+
+function calcularTempoAposentadoria($idade) {
+    if($idade < 18 ) {
+        //Lança um exceção baseado em uma lógica
+        throw new FaixaEtariaException('Ainda está muito longe');
+    }
+    if($idade > 70) {
+        throw new FaixaEtariaException('Já deveria estar aposentado');
+    }
+    return 70 - $idade; 
+}
+
+$idadesAvaliadas = [15, 30, 60, 80];
+
+foreach($idadesAvaliadas as $idade) {
+    try {
+        //Se for gerado uma exceção a execução salta para o "catch"
+        $tempoRestante = calcularTempoAposentadoria($idade);
+        echo "Idade: $idade, $tempoRestante anos restantes<br><br>";
+    } catch(FaixaEtariaException $e) {
+        echo "Não foi possível calcular para $idade anos.<br>";
+        echo "Motivo: {$e->getMessage()}<br><br>";
+    }
+}
+
+echo "Fim";
+```
+
+
+
 
 [VOLTAR](.)
