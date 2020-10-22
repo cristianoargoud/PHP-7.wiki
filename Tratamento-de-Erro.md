@@ -26,6 +26,7 @@ try {
 * Para que uma exceção seja lançada é preciso utilizar a palavra `throw`.
 * É possível associar erros mais específicos com o "catch" ex: `DivisionByZeroError`.
 * A palavra `Throwable` é utilizada para erros mais genéricos caso não exista um tratamento mais específico.
+* O bloco `finally` sempre será executado.
 
 _Exemplo:_
 
@@ -37,7 +38,10 @@ try {
     echo 'Divisão por zero<br>';
 } catch(Throwable $e) {
     echo 'Erro encontrado: ' . $e->getMessage() . '<br>';
+}  finally {
+    echo 'Sempre executado!';
 }
+
 ```
 
 [VOLTAR](.)
