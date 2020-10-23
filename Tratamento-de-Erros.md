@@ -90,7 +90,91 @@ foreach($idadesAvaliadas as $idade) {
 echo "Fim";
 ```
 
+## Mostrar erros na tela
+* Com o comando `ini_set()` é possível exibir erros na tela
 
+_Exemplo:_
+
+```
+ini_set('display_errors', 1);
+echo  4 / 0 ;
+```
+
+_Saída de tela:_
+
+```
+Warning: Division by zero in C:\Users\computador\Desktop\CURSO PHP\gerenciador_erro.php on line 6
+INF
+```
+
+
+## Não Mostrar erros na tela
+* Para não exibir os erros na tela utilizar o comando `ini_restore()`.
+
+_Exemplo:_
+
+```
+ini_restore('display_errors');
+```
+
+## Filtrar os Erros na tela
+* Para filtrar quais erros devem ser reportados utilizar a função `Error_reporting()`.
+* O PHP tem vários níveis de erros, usando esta função é possível definir o nível durante a execução do seu script.
+* Retorna o nível anterior de error_reporting.
+* Para maiores informações acessar:  [Error_reporting()](https://www.php.net/manual/pt_BR/function.error-reporting.php).
+
+_Sintaxe:_
+
+```
+error_reporting ([ int $nível ] ) : int 
+```
+
+_Exemplo:_
+
+```
+//Mostra todos os tipos de Mensagens 
+error_reporting(E_ALL);
+```
+
+## função do usuário para manipular erros.
+* O manipulador padrão de erros do PHP é completamente ignorado.
+* As configurações de error_reporting() não terão efeito e o seu manipulador de erro será chamado.
+* Para maiores informações acessar:  [set_error_handler](https://www.php.net/manual/pt_BR/function.set-error-handler.php).
+
+_Sintaxe:_
+
+```
+set_error_handler ( callback $error_handler [, int $error_types ] ) : mixed;
+```
+
+* $error_handler - Função do Usuário.
+    * A função do usuário precisa aceitar dois parâmetros: o código de erro, e uma string descrevendo o erro. 
+    * Existem três parâmetros opcionais que podem ser Informados:
+        * o nome do arquivo no qual o erro aconteceu.
+        * o número da linha na qual o erro aconteceu.
+        * o contexto no qual o erro aconteceu (uma matriz que aponta para a tabela de símbolos ativos no ponto em que o erro aconteceu).
+    * Se a função retornar FALSE então o manipulador de erro normal continua.
+        
+        _Sintaxe:_
+
+        ```
+        handler ( int $errno , string $errstr [, string $errfile [, int $errline [, array $errcontext ]]] )
+        ```
+* $error_types - Tipos de Erros.
+    * Pode ser usado para mascarar o uso da função error_handler da mesma maneira que a configuação error_reporting controla quais erros são exibidos. 
+    * Sem esta mascara definida a função error_handler será chamada para cada erro sem se importar com a definição de error_reporting.
+
+_Exemplo:_
+
+```
+function filtrarMensagem($errono, $errstring) {
+    $text = 'include' ;
+    // Retorna False se não encontrou a String
+    return !!stripos(" $errstring", $text);    
+}
+
+set_error_handler('filtrarMensagem', E_WARNING);
+```
 
 
 [VOLTAR](.)
