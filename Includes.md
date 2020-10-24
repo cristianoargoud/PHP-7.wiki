@@ -97,5 +97,51 @@ Fatal error: require(): Failed opening required 'arquivo_inexistente.php' (inclu
 Fim do Arquivo
 ```
 
+## Include/Require vs Return
+* Require e Include podem receber retornos de arquivos.
+* Se o arquivo não possuir um `return` retorna `1`.
+* Se o arquivo não existir retorna `false`.
+
+_Arquivo: return_usado.php_
+
+```
+$variavelRetornada = 'Sou um retorno';
+return $variavelRetornada;
+```
+
+_Exemplo:_
+
+```
+$valorRetorno = require('return_usado.php');
+echo "$valorRetorno<br>";  //sou um retorno
+```
+
+## Include/Require Once
+* Utilizando o `include_once` ou o `require_once` é possível fazer a chamada várias vezes
+
+_Arquivo: include_once_arquivo.php_
+
+```
+echo 'Carregando: include_once_arquivo <br>';
+
+$variavel = 'Estou definida';
+
+function somar($a, $b) {
+    return $a + $b;
+}
+```
+
+_Exemplo:_
+
+```
+include('include_once_arquivo.php');
+echo 'Variável: ' . $variavel . '<br>';
+$variavel = 'Novo Valor';
+include_once('include_once_arquivo.php');
+echo 'Variável: ' . $variavel . '<br>';
+
+```
 
 
+
+[VOLTAR](.)
