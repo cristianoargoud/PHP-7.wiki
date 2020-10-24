@@ -163,6 +163,11 @@ set_error_handler ( callback $error_handler [, int $error_types ] ) : mixed;
 * $error_types - Tipos de Erros.
     * Pode ser usado para mascarar o uso da função error_handler da mesma maneira que a configuação error_reporting controla quais erros são exibidos. 
     * Sem esta mascara definida a função error_handler será chamada para cada erro sem se importar com a definição de error_reporting.
+    * Existem 4 tipos de erros principais:
+        * Notice - Continuam a execução do programa.
+        * Warning - Continuam a execução do programa.
+        * Fatal Error - Cancela a execução do programa
+        * Parse Error - Cancela a execução do programa
 
 _Exemplo:_
 
