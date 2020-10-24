@@ -18,7 +18,7 @@ Item | Tópico | Descrição  | Link
   10 | Condicionais | If Else, Elseif, Switch | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Condicionais) | 
   11 | Estruturas de Repetição | While, Do While, Continue, Break, For, Foreach | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Estruturas-de-Repeti%C3%A7%C3%A3o) | 
   12 | Funções | Estrutura Básica, Escopo, Argumentos, Retorno, Argumentos por Referência, Argumentos com valor padrão, Tipos de Argumentos, Tipos de Retorno, Funções Anônimas, Funções Anônimas como Parâmetro, Callable, Closure, Função Recursiva, Retornando uma Função | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Fun%C3%A7%C3%B5es) | 
-  13 | Tratamento de Erros |  | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tratamento-de-Erros) | 
+  13 | Tratamento de Erros | Hierarquia de erros no PHP, Try / Catch, Criando Exceptions, Criando Erros Personalizados por Exception, Mostrar erros na tela, Não Mostrar erros na tela, Filtrar os Erros na tela, Função do usuário para manipular erros | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tratamento-de-Erros) | 
 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud?tab=repositories)
