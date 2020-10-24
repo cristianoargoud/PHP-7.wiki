@@ -31,16 +31,37 @@ try {
 _Exemplo:_
 
 ```
-try {
-    throw new Exception('Ocorreu um Erro de Exception!');
-    echo intdiv(7,0);
-} catch(DivisionByZeroError | Exception $e) {
-    echo 'Divisão por zero<br>';
-} catch(Throwable $e) {
-    echo 'Erro encontrado: ' . $e->getMessage() . '<br>';
-}  finally {
-    echo 'Sempre executado!';
+$t = 3;
+$a = [1, 2, 3];
+$b = [0,'$',1];
+for($i = 0; $i < $t; $i++) {
+    try {
+      if(!is_numeric($a[$i])) {
+        throw new Exception("Valor não pode ser convertido para inteiro: '{$a[$i]}'");
+      } elseif(!is_numeric($b[$i])) {
+        throw new Exception("Valor não pode ser convertido para inteiro: '{$b[$i]}'");
+      } else {
+        echo 'Resultado da Divisão: ' . intdiv($a[$i],$b[$i]) . '<br>' ;
+      }
+    } catch(DivisionByZeroError $e) {
+        echo 'Erro: Divisão por zero não permitida' . '<br>' ;
+    } catch(Exception $e) {
+        echo 'Erro: ' . $e->getMessage() . '<br>';
+    } finally {
+      echo '--------------------------------------------------------------- <br>';
+    }    
 }
+```
+
+_Saída de Tela:_
+
+```
+Erro: Divisão por zero não permitida
+---------------------------------------------------------------
+Erro: Valor não pode ser convertido para inteiro: '$'
+---------------------------------------------------------------
+Resultado da Divisão: 3
+---------------------------------------------------------------
 ```
 
 
