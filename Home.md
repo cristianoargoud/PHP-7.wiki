@@ -21,6 +21,18 @@ Item | Tópico | Descrição  | Link
   13 | Tratamento de Erros | Hierarquia de erros no PHP, Try / Catch, Criando Exceptions, Criando Erros Personalizados por Exception, Mostrar erros na tela, Não Mostrar erros na tela, Filtrar os Erros na tela, Função do usuário para manipular erros | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tratamento-de-Erros) | 
   14 | Includes | Usando o Include, Usando Include em Função, Require vs Include, Include/Require vs Return, Include/Require Once | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Includes) | 
 
+
+## PHP Avançado
+
+
+Escopo
+---
+
+Item | Tópico | Descrição  | Link 
+-------------- | ------ | ------ | ------
+  01 | Orientação a Objetos | Sintaxe Básica | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Sintaxe-B%C3%A1sica) | 
+
+
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud/PHP-7)
 
 
