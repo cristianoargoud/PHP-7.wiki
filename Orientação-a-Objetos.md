@@ -6,7 +6,7 @@
 _Exemplo:_
 
 ```php
-//Função = Metodo
+// Função = Metodo 
 class Cliente {
     //Atributos
     public $nome = 'Anônimo';
@@ -35,20 +35,24 @@ echo $c1->apresentar();
 ```
 
 ## Construtor e Destrutor
+* O método `__construct()` é executado sempre que a classe é instanciada.
+* O método `__destruct()` é executado quando o objeto é destruído.
 
 _Exemplo:_
 
-```
+```php
 class Pessoa {
     public $nome;
     public $idade;
 
+    //Método Construtor recebendo parâmetros
     function __construct($novoNome, $idade = 18) {
         echo 'Constructor Invocado! <br>';
         $this->nome = $novoNome;
         $this->idade = $idade;
     }
 
+    //Método Destrutor 
     function __destruct() {
         echo 'E morreu! <br>'; 
     }
@@ -58,18 +62,81 @@ class Pessoa {
     }
 }
 
-//Criar o objeto passando parametros
+//Criar o objeto passando parâmetros
 $pessoa = new Pessoa('Rebeca Maria', 40);
+
+//Chama o Método do Objeto
 $pessoa->apresentar();
+
 //Chama o destrutor
 unset($pessoa);
 
-$pessoaB = new Pessoa('João Pessoa', 13);
-$pessoaB->apresentar();
-//Chama o destrutor com NULL
-$pessoaB =  null;
 
 ```
+
+## Herança
+* Para criar uma herança usar as palavras `class NovaClasse extends`
+* Para reutilizar um método da Classe Pai utiliza-se a palavra `parent::`
+
+_Exemplo:_
+
+```php
+//Criação da Classe
+class Pessoa {
+    public $nome;
+    public $idade;
+
+    function __construct($nome, $idade) {
+        $this->nome = $nome;
+        $this->idade = $idade;
+        echo 'Pessoa Criada! <br>';
+    }
+
+    function __destruct() {
+        echo 'Pessoa diz: Tchau !!';
+    }
+
+    public function apresentar() {
+        echo "{$this->nome}, {$this->idade} anos<br>"; 
+    }
+}
+
+//Criando um Herança da Classe Pessoa
+class Usuario extends Pessoa {
+    public $login;
+
+    //Método Construtor
+    function __construct($nome, $idade, $login) {
+        //Reutilizando o construtor da classe Pai
+        parent::__construct($nome, $idade);
+        $this->login = $login;
+        echo 'Usuario Criado! <br>';
+    }
+
+    //Método Destrutor
+    function __destruct() {
+        echo 'Usuário diz: Tchau <br>';
+        //Chamando o Destruct da classe Pai
+        parent::__destruct();
+    }
+
+    //Adicionando na função Apresentar
+    public function apresentar() {
+        echo "@{$this->login}: !!!";
+        //Reutilizar a função da Classe Pai
+        parent::apresentar();
+    }
+}
+
+//Estancia a classe Usuario
+$usuario = new Usuario('Gustavo Mendonça', 21, 'gust_mend');
+$usuario->apresentar();
+
+unset($usuario);
+```
+
+
+[VOLTAR](.)
 
 
 
