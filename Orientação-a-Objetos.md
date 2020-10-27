@@ -5,7 +5,7 @@
 
 _Exemplo:_
 
-```
+```php
 //Função = Metodo
 class Cliente {
     //Atributos
