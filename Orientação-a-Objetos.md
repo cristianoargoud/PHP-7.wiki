@@ -135,6 +135,77 @@ $usuario->apresentar();
 unset($usuario);
 ```
 
+## Visibilidades
+* `public`:
+  * Classe Instanciada:
+    * Método: `Visível`
+    * Propriedades: `Visível`
+  * Classe Herdada:
+    * Método: `Visível`
+    * Propriedades: `Visível`
+* `protected`:
+  * Classe Instanciada:
+    * Método:  `Não visível`
+    * Propriedades: `Não visível diretamente`, `Visível por método público`
+  * Classe Herdada:
+    * Método: `Não visível diretamente`, `Visível por método público`
+    * Propriedades: `Não visível diretamente`, `Visível por método público` 
+* `private`:
+  * Classe Instanciada:
+    * Método:  `Não visível diretamente`, `Visível por método público`  
+    * Propriedades: `Não visível diretamente`, `Visível por método público` 
+  * Classe Herdada:
+    * Método: `Não visível`, `Não herdado`
+    * Propriedades: `Não visível`, `Não herdado`
+
+_Exemplo:_
+
+```php
+class A {
+    public $publico = 'Publico';
+    protected $protegido = 'Protegido';
+    private $privado = 'Privado';
+
+    //Método visível fora do Objeto
+    public function mostrarA() {
+        //Método protegido visível fora da classe
+        $this->naoMostrar();
+        echo "Class a) Publico = {$this->publico} <br>";
+        echo "Class a) Protegido = {$this->protegido} <br>";
+        echo "Class a) Privado = {$this->privado} <br>";
+    }
+
+    protected function vaiPorHeranca() {
+        echo 'Serei transmitido por herança! <br>'; 
+    }
+    
+    //Não será mostrada fora do Objeto
+    private function naoMostrar() {
+        echo 'Não vou imprimir! <br>';
+    } 
+}
+
+$a = new A();
+$a->mostrarA(); 
+
+//Herdando a Classe e recebendo as propriedades
+class B extends A {
+    public function mostrarB() {
+        echo "Class B) Publico = {$this->publico} <br>";
+
+        echo "Class B) Protegido = {$this->protegido} <br>";
+        //Visível somente na classe que é criado
+        echo "Class B) Privado = {$this->privado} <br>";
+        //Só pode ser acessado dentro da classe que herdou
+        parent::vaiPorHeranca();
+    }
+}
+
+$b = new B();
+
+$b->mostrarB();
+```
+
 
 [VOLTAR](.)
 
