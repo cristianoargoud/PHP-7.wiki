@@ -206,6 +206,92 @@ $b = new B();
 $b->mostrarB();
 ```
 
+## Membros Estáticos
+* Propriedades e constantes marcados com `static` pertencem a **Classe** e tem seu acesso diferenciado 
+* Para acessar uma propriedade e constante `static` utiliza-se a palavra `self::`
+* Para acessar um Método `static` deve-se acessar diretamente com `::`
+* É possível acessar um static diretamente sem instanciar a classe 
+
+_Exemplo:_
+
+```php
+class A {
+    public $naoStatic = 'Variável de instancia';
+    public static $static = 'Variável de classe (Estática)';
+
+    public function mostrarA() {
+        echo "Não estática = {$this->naoStatic} <br>";
+        //Usando self:: para acessar uma variavel estatica
+        echo "Estática = "  . self::$static . "<br>";
+    }
+     
+    public static function mostrarStaticA() {
+        echo "Função Estática = " . self::$static . "<br>";
+    }
+}
+
+//Acessando via Instancia
+$ObjetoA = new A();
+$ObjetoA->mostrarA();
+echo '<br>';
+
+//Acessando uma variavel statica direto da classe
+echo A::$static, ' Acesso direto a Classe<br>';
+//Forma correta de acessar uma função estatica direto da classe
+A::mostrarStaticA();
+
+echo '<br>';
+A::$static = "Alterado membro de classe!";
+echo A::$static, '<br>'; //acessear diretamente pela classe
+```
+
+## Interface
+* Na interface deve-se definir métodos e comportamentos  que devem ser implementados a partir das classes
+* Quando implementado interfaces as funções declaradas nestas devem ser obrigatoriamente implementadas
+* Utiliza-se a palavra `implements` para referenciar uma **interface**
+* Uma classe pode implementar múltiplas interfaces
+* Interfaces devem apenas possuir os métodos **públicos** declarados 
+* Uma interface pode estender de múltiplas interfaces utilizando a palavra `extends`
+
+_Exemplo:_
+
+```php
+interface Animal {
+    function respirar();
+}
+
+interface Mamifero {
+    function mamar();
+}
+
+//Interface extendendo multiplas interfaces
+interface Canino extends Animal, Mamifero {
+    function latir(): string;
+}
+
+
+// Classe implementando multiplas Interfaces
+class Cachorro implements Canino {
+    function respirar()  {
+        return 'Irei usar oxigênio!';
+    }
+
+    function latir(): string {
+        return 'au au';
+    }
+
+    function mamar() {
+        return 'Irei beber leite';
+    }
+
+}
+
+$animal1 = new Cachorro();
+echo $animal1->respirar(), '<br>';
+echo $animal1->latir(), '<br>';
+echo $animal1->mamar(), '<br>';
+```
+
 
 [VOLTAR](.)
 
