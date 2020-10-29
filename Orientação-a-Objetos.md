@@ -345,6 +345,91 @@ $c->metodo1();
 $c->metodo3();
 ```
 
+## Modificador Final
+* Evita que determinados Métodos ou Funções sejam sobrescritos
+* Uma classe que não pode ser herdada utiliza a palavra `final`
+
+
+_Exemplo:_
+
+```php
+//Classe Abstrata pode ter metodos Abstratos
+//Classe Abstrata pode ter metodos Concretos
+abstract class ClasseAbstrata {
+    //Obrigatório a implementação na Classe Concreta
+    abstract public function metodo1();
+
+    //Função que não pode ser sobreescrita na Herança (final)
+    final public function metodo2() {
+        echo 'Não vou mudar!<br>';
+    }
+}
+
+//Extendendo uma Classe Abstrata
+class ClasseExtendida extends ClasseAbstrata {
+    public function metodo1() {
+        echo 'Executando médoto1<br>';
+    }
+}
+
+//Instanciando uma Classe
+$classe = new ClasseExtendida();
+$classe->metodo1();
+$classe->metodo2();
+
+//Classe marcada como "final" não pode ser herdada, somente instanciada
+final class Unica {
+    public $atributo = 'valor único!!';
+}
+
+$unica = new Unica();
+echo $unica->atributo;
+```
+
+## Traits
+* Reutilização de Código dentro de uma Classe sem o uso de herança
+* Para utilizar um **Trait** utilize a palavra `use`
+* Métodos e Atributos não podem ser acessados diretamente de um **Trait**
+
+_Exemplo:_
+
+```php
+ trait Validacao {
+    public $a = 'Valor a';
+    public function ValidarString($parametro) {
+        return isset($parametro) && $parametro !== '';
+    }
+}
+
+trait ValidacaoMelhor {
+     public $b = 'Valor b';
+     //atributo privado 
+     private $c = 'Valor c privado';
+     public function validarStringMelhor($parametro) {
+         return isset($parametro) && trim($parametro);
+     }
+}
+
+//Classe utilizando metodos criados por "Trait"
+class Usuario {
+    use Validacao, ValidacaoMelhor;
+    //Acesso o valor privado da "TRAIT"
+    public function imprimirValorC() {
+        echo '<br>', $this->c;
+    }
+}
+
+//Instanciando a classe Usuario
+$usuario = new Usuario();
+
+//Acessando os Atributos das "TRAIT" utilizados pela classe
+echo $usuario->a, '<br>';
+echo $usuario->b, '<br>';
+//Imprimindo o Atributo privado da TRAIT
+echo $usuario->imprimirValorC();
+```
+
+
 [VOLTAR](.)
 
 
