@@ -292,6 +292,58 @@ echo $animal1->latir(), '<br>';
 echo $animal1->mamar(), '<br>';
 ```
 
+## Classe Abstrata
+* Uma interface possui 0% dos métodos implementados
+* Uma classe concreta possui 100% dos métodos implementados
+* Uma classe abstrata possui todos os métodos sem corpo ou todos os métodos implementados
+* Uma classe abstrata não pode ser **Instanciada**
+* Para definir uma classe abstrata utiliza-se a palavra `abstract` 
+* O propósito de uma classe abstrata é ser **Herdada**
+* Métodos abstratos pode ser apenas `public` ou `protected`
+* Classes abstratas podem ser herdadas por outras classes abstratas
+* Em uma classe **Concreta** estendida de uma classe **Abstrata** todos os métodos da classe abstrata devem ser definidos
+* É possível aumentar o nível de visibilidade desde que ele seja aumentado
+
+_Exemplo:_
+
+```php
+//Classe abastrata não é obrigado a implementar os METODOS
+abstract class Abstrata {
+    public abstract function metodo1();
+    protected abstract function metodo2($parametro);
+}
+
+//Classe Abstrata herdada por outra classe abstrata
+abstract class FilhaAbstrata extends Abstrata {
+    public function metodo1() {
+        echo "Executando método 1<br>";
+    }   
+    
+    public abstract function metodo3();
+}
+
+//Na Classe CONCRETA os METODOS herdados são obrigados a serem implementados
+class Concreta extends FilhaAbstrata {
+    public function metodo1() {
+        echo "Executando método 1 extendido <br>";
+        //Chama diretamente o METODO da classe 
+        parent::metodo1();
+            }
+    //Metodo protegido não pode ser acessado pela classe instanciada
+    protected function metodo2($parametro) {
+        echo "Executando método 2, com parametro $parametro <br>";        
+    }
+
+    public function metodo3() {
+        echo "Executando método 3 <br>";
+        $this->metodo2('interno');
+    }
+}
+
+$c = new Concreta();
+$c->metodo1();
+$c->metodo3();
+```
 
 [VOLTAR](.)
 
