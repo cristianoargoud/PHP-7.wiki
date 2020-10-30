@@ -1,3 +1,33 @@
+# Escopo
+
+[1. Definição de uma Classe, Atributos e Métodos](#defini%C3%A7%C3%A3o-de-uma-classe-atributos-e-m%C3%A9todos)
+
+[2. Construtor e Destrutor](#construtor-e-destrutor) 
+
+[3. Herança](#heran%C3%A7a) 
+
+[4. Visibilidades](#visibilidades)
+
+[5. Membros Estáticos](#membros-est%C3%A1ticos)
+
+[6. Interface](#interface)
+
+[7. Classe Abstrata](#classe-abstrata)
+
+[8. Modificador Final](#modificador-final)
+
+[9. Traits](#traits)
+
+[10. Conflitos de Traits](#conflitos-de-traits)
+
+[11. Métodos Mágicos](#m%C3%A9todos-m%C3%A1gicos)
+
+[12. Polimorfismo](#polimorfismo)
+
+
+***
+
+
 ## Definição de uma Classe, Atributos e Métodos
 * A palavra `class` define uma classe
 * `public` define a visibilidade dos Atributos e Métodos da Classe
@@ -427,6 +457,161 @@ echo $usuario->a, '<br>';
 echo $usuario->b, '<br>';
 //Imprimindo o Atributo privado da TRAIT
 echo $usuario->imprimirValorC();
+```
+
+## Conflitos de Traits
+* Tratamento para quando existe conflito de funções com o mesmo nome
+* Para escolher qual função usar no conflito utiliza-se `insteadOf` e o simbolo `::`  ex: `trait::função insteadOf trait_ignorado`
+* É possível utilizar um **Alias** para substituição do nome da função usando a palavra `as` ex: `trait::função as novonome`
+
+_Exemplo:_
+
+```php
+// Tratamento para "Traits" duplicados
+trait validacao {
+    public function validarString($parametro) {
+        return isset($parametro)  && $parametro !== '';
+    }
+}
+
+trait validacaoMelhor {
+    public function validarString($parametro) {
+        return isset($parametro) && trim($parametro);
+    }
+}
+
+class Usuario {
+    //Utilizando o "insteadOf" para resolver conflitos
+    use validacao, validacaoMelhor {
+        validacaoMelhor::validarstring insteadOf validacao;
+        //Resolução de conflito por substituição (Alias)
+        validacao::validarString as validacaoSimples;
+    }
+}
+
+$usuario = new Usuario();
+//Função resolvida com "insteadOf"
+$usuario->validarString(' ');
+echo '<br>';
+//Função resolvida por substituição
+$usuario->validacaoSimples(' ');
+```
+
+## Métodos Mágicos
+* Para visualizar os métodos mágicos do PHP acessar o link:  [Métodos Mágicos](https://www.php.net/manual/pt_BR/language.oop5.magic.php)
+* O construtor `__construct()` e o destrutor `__destruct()` são métodos mágicos
+* Todos os métodos mágicos **DEVEM** ser declarados como public
+
+_Exemplo:_
+
+```php
+class Pessoa {
+    public $nome;
+    public $idade;
+
+    function __construct($nome, $idade) {
+        echo 'Construtor Invocado!<br>';
+        $this->nome = $nome;
+        $this->idade = $idade;
+    }
+
+    function __destruct() {
+        echo 'E morreu!';
+    }
+    //Permite que uma classe decida como se comportar quando convertida para uma string
+    public function __toString() {
+        return "{$this->nome} tem {$this->idade} anos.";
+    }
+
+    //Força a classe a ser convertida para uma String
+    public function apresentar() {
+        echo $this . "<br>";
+    }
+    //Utilizado para ler propriedades inacessíveis 
+    public function __get($atrib) {
+        echo "Lendo atributo não declarado: {$atrib}<br>"; 
+    }
+    //Utilizado para escrever dados em propriedades inacessíveis.
+    public function __set($atrib, $valor) {
+        echo "Alterando atributo não declarado: {$atrib}/{$valor}<br>";
+    }
+    //Utilizado ao invocar métodos inacessíveis em um contexto de objeto
+    public function __call($metodo, $params) {
+        echo "Tentando executar método (${metodo}), ";
+        echo "com os parametros: ";
+        print_r($params);
+    }
+}
+//Executa o metodo construtor __construct()
+$pessoa = new Pessoa('Ricardo', 40);
+
+//Executa o __toString
+$ pessoa->apresentar();
+
+//Classe tenta retornar uma string e roda o método __toString()
+echo $pessoa, '<br>' ;
+
+//Utilizado uma propriedade inacessível com __get()
+$pessoa->nomeCompleto;
+
+//Tentando atribuir um valor a uma propriedade inacessível __set()
+$pessoa->nomeCompleto = 'Novo Valor'; 
+
+//Tentando executar um método não existente __call()
+$pessoa->exec(1, 'Teste', True, [1,2,3]);
+
+echo '<br>';
+//E executa o destrutor __destruct()
+$pessoa = null;
+```
+
+## Polimorfismo
+* Usar uma Classe que pode assumir o Papel de outras classes Ex: `Comida -> Arroz -> Feijao -> Sorvete`
+
+_Exemplo:_
+
+```php
+abstract class Comida {
+    public $peso;
+}
+
+class Arroz extends Comida {
+    
+}
+
+class Feijao extends Comida {
+    
+}
+
+class Pessoa {
+    public $peso;
+
+    function __construct($peso) {
+        $this->peso = $peso;
+    }
+    //Parâmetro $comida é a classe Arroz
+    public function comer(Comida $comida) {
+        $this->peso += $comida->peso;
+    }
+}
+
+//Instanciando a Classe Arroz
+$c1 = new Arroz();
+//Atribuindo o valor de "Peso" estendido da classe "Arroz"
+$c1->peso = 0.50;
+
+//Instanciando a Classe Feijao
+$c2 = new Feijao();
+//Atribuindo o valor de "Peso" estendido da classe "Feijao"
+$c2->peso = 1.50;
+
+//Instanciando a Classe Pessoa e atribuindo o "Peso" pelo Construtor
+$p = new Pessoa(80.00);
+//Atribuindo "Peso" da Classe "Arroz" ao "Peso" da classe "Pessoa"
+$p->comer($c1);
+$p->comer($c2);
+
+echo $p->peso;
 ```
 
 
