@@ -631,12 +631,6 @@ $p->comer($c2);
 
 echo $p->peso;
 ```
-[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](.)
-
-<p align="left">
-  <a href="https://github.com/cristianoargoud/PHP-7/wiki">
-    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png" width=205 height=40>
-  </a>
-</p>
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](.)
