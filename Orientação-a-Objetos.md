@@ -24,13 +24,6 @@
 
 [12. Polimorfismo](#polimorfismo)
 
-<p align="left">
-  <a href="https://github.com/cristianoargoud/PHP-7/wiki">
-    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png" width=205 height=40>
-  </a>
-</p>
-
-
 ***
 
 
@@ -75,6 +68,7 @@ echo $c1->apresentar();
   </a>
 </p>
 
+[![license](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Construtor e Destrutor
 * O método `__construct()` é executado sempre que a classe é instanciada.
