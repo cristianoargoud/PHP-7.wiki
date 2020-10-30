@@ -62,13 +62,8 @@ $c1->idade = 27;
 //Executa o Método do Objeto
 echo $c1->apresentar();
 ```
-<p align="left">
-  <a href="https://github.com/cristianoargoud/PHP-7/wiki/Orienta%C3%A7%C3%A3o-a-Objetos/#escopo">
-    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png" width=205 height=40>
-  </a>
-</p>
 
-[![license](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Construtor e Destrutor
 * O método `__construct()` é executado sempre que a classe é instanciada.
@@ -106,9 +101,9 @@ $pessoa->apresentar();
 
 //Chama o destrutor
 unset($pessoa);
-
-
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Herança
 * Para criar uma herança usar as palavras `class NovaClasse extends`
@@ -170,6 +165,7 @@ $usuario->apresentar();
 
 unset($usuario);
 ```
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Visibilidades
 * `public`:
@@ -242,6 +238,8 @@ $b = new B();
 $b->mostrarB();
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 ## Membros Estáticos
 * Propriedades e constantes marcados com `static` pertencem a **Classe** e tem seu acesso diferenciado 
 * Para acessar uma propriedade e constante `static` utiliza-se a palavra `self::`
@@ -280,6 +278,8 @@ echo '<br>';
 A::$static = "Alterado membro de classe!";
 echo A::$static, '<br>'; //acessear diretamente pela classe
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Interface
 * Na interface deve-se definir métodos e comportamentos  que devem ser implementados a partir das classes
@@ -327,6 +327,8 @@ echo $animal1->respirar(), '<br>';
 echo $animal1->latir(), '<br>';
 echo $animal1->mamar(), '<br>';
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Classe Abstrata
 * Uma interface possui 0% dos métodos implementados
@@ -381,6 +383,8 @@ $c->metodo1();
 $c->metodo3();
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 ## Modificador Final
 * Evita que determinados Métodos ou Funções sejam sobrescritos
 * Uma classe que não pode ser herdada utiliza a palavra `final`
@@ -421,6 +425,8 @@ final class Unica {
 $unica = new Unica();
 echo $unica->atributo;
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Traits
 * Reutilização de Código dentro de uma Classe sem o uso de herança
@@ -465,6 +471,8 @@ echo $usuario->b, '<br>';
 echo $usuario->imprimirValorC();
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 ## Conflitos de Traits
 * Tratamento para quando existe conflito de funções com o mesmo nome
 * Para escolher qual função usar no conflito utiliza-se `insteadOf` e o simbolo `::`  ex: `trait::função insteadOf trait_ignorado`
@@ -502,6 +510,8 @@ echo '<br>';
 //Função resolvida por substituição
 $usuario->validacaoSimples(' ');
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 ## Métodos Mágicos
 * Para visualizar os métodos mágicos do PHP acessar o link:  [Métodos Mágicos](https://www.php.net/manual/pt_BR/language.oop5.magic.php)
@@ -571,6 +581,8 @@ echo '<br>';
 $pessoa = null;
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 ## Polimorfismo
 * Usar uma Classe que pode assumir o Papel de outras classes Ex: `Comida -> Arroz -> Feijao -> Sorvete`
 
@@ -619,7 +631,9 @@ $p->comer($c2);
 
 echo $p->peso;
 ```
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](..)
 
 <p align="left">
   <a href="https://github.com/cristianoargoud/PHP-7/wiki">
