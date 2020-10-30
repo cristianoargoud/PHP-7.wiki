@@ -24,6 +24,13 @@
 
 [12. Polimorfismo](#polimorfismo)
 
+<p align="left">
+  <a href="https://github.com/cristianoargoud/PHP-7/wiki">
+    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png" width=205 height=40>
+  </a>
+</p>
+
+
 
 ***
 
