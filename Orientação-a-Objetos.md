@@ -30,13 +30,7 @@
   </a>
 </p>
 
-<p align="left">
-  <a href="https://github.com/cristianoargoud/PHP-7/wiki/Orienta%C3%A7%C3%A3o-a-Objetos/#interface">
-    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png" width=205 height=40>
-  </a>
-</p>
 
-https://github.com/cristianoargoud/PHP-7/wiki/Orienta%C3%A7%C3%A3o-a-Objetos/#interface
 ***
 
 
@@ -75,6 +69,12 @@ $c1->idade = 27;
 //Executa o Método do Objeto
 echo $c1->apresentar();
 ```
+<p align="left">
+  <a href="https://github.com/cristianoargoud/PHP-7/wiki/Orienta%C3%A7%C3%A3o-a-Objetos/#escopo">
+    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png" width=205 height=40>
+  </a>
+</p>
+
 
 ## Construtor e Destrutor
 * O método `__construct()` é executado sempre que a classe é instanciada.
@@ -627,8 +627,8 @@ echo $p->peso;
 ```
 
 
-[VOLTAR](.)
-
-
-
-
+<p align="left">
+  <a href="https://github.com/cristianoargoud/PHP-7/wiki">
+    <img src="https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png" width=205 height=40>
+  </a>
+</p>
