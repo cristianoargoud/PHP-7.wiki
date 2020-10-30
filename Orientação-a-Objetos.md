@@ -633,7 +633,7 @@ echo $p->peso;
 ```
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
-[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](..)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](.)
 
 <p align="left">
   <a href="https://github.com/cristianoargoud/PHP-7/wiki">
