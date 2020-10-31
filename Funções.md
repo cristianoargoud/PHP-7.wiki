@@ -28,6 +28,8 @@
 
 [14. Retornando uma Função](#retornando-uma-fun%C3%A7%C3%A3o)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
 ***
 
 ## Estrutura Básica da Função
