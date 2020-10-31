@@ -10,6 +10,8 @@
 
 [5. Variáveis por Referência](#vari%C3%A1veis-por-refer%C3%AAncia)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
 ***
 
 ## Declaração de Variáveis
