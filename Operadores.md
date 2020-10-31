@@ -1,3 +1,19 @@
+# Escopo
+
+[1. Operadores Aritméticos](#operadores-aritm%C3%A9ticos)
+
+[2. Operador de Concatenação](#operador-de-concatena%C3%A7%C3%A3o) 
+
+[3. Operadores de Comparação](#operadores-de-compara%C3%A7%C3%A3o) 
+
+[4. Operadores Lógicos](#operadores-l%C3%B3gicos)
+
+[5. Operador Ternário](#operador-tern%C3%A1rio)
+
+[6. Tabela Verdade](#tabela-verdade)
+
+***
+
 # Operadores Aritméticos
 
 ## Operações de Soma
@@ -5,7 +21,7 @@
 
 `Exemplo:`
 
-```
+```php
 echo 5 + 6.2;   //11.2
 ```
 
@@ -14,7 +30,7 @@ echo 5 + 6.2;   //11.2
 
 `Exemplo:`
 
-```
+```php
 echo 5 * 10;  //50
 ```
 
@@ -24,7 +40,7 @@ echo 5 * 10;  //50
 
 `Exemplo:`
 
-```
+```php
 echo 7 / 4;  //1.75
 ```
 
@@ -32,7 +48,7 @@ echo 7 / 4;  //1.75
 
 `Exemplo:`
 
-```
+```php
 echo intdiv(7, 4);  //1
 ```
 
@@ -40,7 +56,7 @@ echo intdiv(7, 4);  //1
 
 `Exemplo:`
 
-```
+```php
 echo round(7 / 4); //2
 ```
 
@@ -48,7 +64,7 @@ echo round(7 / 4); //2
 
 `Exemplo:`
 
-```
+```php
 echo 7 % 4;  //3
 ```
 
@@ -56,7 +72,7 @@ echo 7 % 4;  //3
 
 `Exemplo:`
 
-```
+```php
 echo 7 / 0;  //INF
 ```
 
@@ -64,7 +80,7 @@ echo 7 / 0;  //INF
 
 `Exemplo:`
 
-```
+```php
 echo 4 ** 2;  //16
 ```
 
@@ -72,7 +88,7 @@ echo 4 ** 2;  //16
 
 `Exemplo:`
 
-```
+```php
 //  ()
 //  **
 //  /
@@ -87,7 +103,7 @@ echo 4 ** 2;  //16
 
 _Exemplo:_
 
-```
+```php
 $Texto1 = "Meu";
 $Texto2 =  "Concatenado";
 echo $Texto1 . " Texto " . $Texto2;
@@ -101,7 +117,7 @@ echo $Texto1 . " Texto " . $Texto2;
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a == $b); // bool(false)
@@ -112,7 +128,7 @@ var_dump($a == $b); // bool(false)
 
 _Exemplo:_
 
-```
+```php
 $d = 10;
 $e = "10";
 var_dump($a === $b); // bool(false)
@@ -123,7 +139,7 @@ var_dump($a === $b); // bool(false)
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a != $b); // bool(true)
@@ -135,7 +151,7 @@ var_dump($a <> $b); // bool(true)
 
 _Exemplo:_
 
-```
+```php
 $d = 10;
 $e = "10";
 var_dump($a !== $b); // bool(true)
@@ -146,7 +162,7 @@ var_dump($a !== $b); // bool(true)
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a < $b); // bool(true)
@@ -156,7 +172,7 @@ var_dump($a < $b); // bool(true)
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a > $b); // bool(false)
@@ -166,7 +182,7 @@ var_dump($a > $b); // bool(false)
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a <= $b); // bool(true)
@@ -176,7 +192,7 @@ var_dump($a <= $b); // bool(true)
 
 _Exemplo:_
 
-```
+```php
 $a = 10;
 $b = 20;
 var_dump($a >= $b); // bool(false)
@@ -189,7 +205,7 @@ var_dump($a >= $b); // bool(false)
 
 _Exemplo:_
 
-```
+```php
 var_dump(!true);  // bool(false)
 ```
 
@@ -198,7 +214,7 @@ var_dump(!true);  // bool(false)
 
 _Exemplo:_
 
-```
+```php
 //Bloco IF/ELSE para exemplificar o operador ternário
 $idade = 17;
 if($idade >= 18) {
