@@ -1,9 +1,23 @@
+# Escopo
+
+[1. Laço While](#la%C3%A7o-while)
+
+[2. Laço Do While](#la%C3%A7o-do-while) 
+
+[3. Continue e Break](#continue--e--break) 
+
+[4. Laço For](#la%C3%A7o-for)
+
+[5. Laço Foreach](#la%C3%A7o-foreach)
+
+***
+
 ## Laço `WHILE`
 * Executa o laço enquanto a condição for "VERDADEIRA".
 
 _Exemplo:_
 
-```
+```php
 const VALOR_LIMITE = 5;
 $contador = 0;
 
@@ -13,13 +27,15 @@ while($contador < VALOR_LIMITE) {
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Laço `DO WHILE`
 * Executa as instruções antes da validação do laço.
 * Ao final da instrução deve ser colocado o ponto e virgula `;`.
 
 _Exemplo:_
 
-```
+```php
 const VALOR_LIMITE = 15;
 $contador = 0;
 
@@ -30,13 +46,15 @@ do {
 
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## CONTINUE  e  BREAK
 * A palavra `Continue` faz com que o laço salte para a validação e não execute mais nenhuma instrução.
 * A palavra `Break` faz com que o laço While seja "FINALIZADO".
 
 _Exemplo:_
 
-```
+```php
 const VALOR_LIMITE = 5;
 $contador = 0;
 
@@ -52,6 +70,8 @@ while(true) {
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Laço FOR
 * O laço `For` executa uma instrução de código enquanto a validação não for `Verdadeira`.
 * O laço possui três parâmetros separados por ponto e virgula `;` são eles:  `Inicializador da variável ; Validação ; Incremento`.
@@ -60,7 +80,7 @@ while(true) {
 
 _Exemplo:_
 
-```
+```php
 for($cont = 1; $cont <= 5; $cont++) {
     echo "$cont <br>";
 }
@@ -70,7 +90,7 @@ for($cont = 1; $cont <= 5; $cont++) {
 
 _Exemplo:_
 
-```
+```php
 for(; $cont <= 10; $cont++) {
     echo "$cont <br>";
 }
@@ -80,12 +100,14 @@ for(; $cont <= 10; $cont++) {
 
 _Exemplo:_
 
-```
+```php
 for(; $cont <= 15; ) {
     echo "$cont <br>";
     $cont++;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Laço FOREACH.
 * O laço é utilizado para percorrer todos os elementos de uma `Array`.
@@ -94,7 +116,7 @@ for(; $cont <= 15; ) {
 
 _Exemplo:_
 
-```
+```php
 $array = [
     1 => 'Domingo',
     'Segunda',
@@ -110,12 +132,11 @@ foreach ($array as $valor) {
 }
 ```
 
-
 ### Percorrendo a `Chave` e o `Valor` da Array
 
 _Exemplo:_
 
-```
+```php
 $array = [
     1 => 'Domingo',
     'Segunda',
@@ -135,7 +156,7 @@ foreach ($array as $indice => $valor) {
 
 _Exemplo:_
 
-```
+```php
 $matrix = [
     ['a', 'e', 'i', 'o', 'u'],
     ['b', 'c', 'd']
@@ -154,7 +175,7 @@ foreach ($matrix as $linha) {
 
 _Exemplo:_
 
-```
+```php
 $numeros = [1, 2, 3, 4, 5];
 //Atualiza os valores da Array pegando o endereço da variável
 foreach ($numeros as &$dobrar) {
@@ -163,5 +184,6 @@ foreach ($numeros as &$dobrar) {
 }
 ```
 
-[VOLTAR](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
