@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. Comentários de uma linha](#coment%C3%A1rios-de-uma-linha)
 
