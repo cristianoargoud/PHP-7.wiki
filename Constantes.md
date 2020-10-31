@@ -1,8 +1,10 @@
-# Escopo
+# Índice
 
 [1. Constantes](#constantes)
 
 [2. Constantes Mágicas](#constantes-m%C3%A1gicas) 
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
 
