@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. Definição de uma Classe, Atributos e Métodos](#defini%C3%A7%C3%A3o-de-uma-classe-atributos-e-m%C3%A9todos)
 
@@ -23,6 +23,8 @@
 [11. Métodos Mágicos](#m%C3%A9todos-m%C3%A1gicos)
 
 [12. Polimorfismo](#polimorfismo)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
 
