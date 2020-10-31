@@ -98,6 +98,8 @@ echo 4 ** 2;  //16
 //  -
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 # Operador de Concatenação
 * Para concatenar valores utiliza-se o sinal de ponto `.`
 
@@ -109,6 +111,7 @@ $Texto2 =  "Concatenado";
 echo $Texto1 . " Texto " . $Texto2;
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 # Operadores de Comparação
 * Operadores de comparação sempre retornam um valor `boolean`.
@@ -198,6 +201,8 @@ $b = 20;
 var_dump($a >= $b); // bool(false)
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
+
 # Operadores Lógicos
 
 ## Operador lógico de "Negação"  `!=`
@@ -208,6 +213,8 @@ _Exemplo:_
 ```php
 var_dump(!true);  // bool(false)
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 # Operador Ternário
 * O operador ternário é representado pelo simbolo de `?` para o "VERDADEIRO"  e `:` para "FALSE".   
@@ -227,6 +234,8 @@ if($idade >= 18) {
 $status = $idade >= 18 ? 'Maior de idade' : 'Menor de idade';
 echo "$status<br>";
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#escopo)
 
 # Tabela Verdade
 
@@ -260,5 +269,6 @@ echo "$status<br>";
 | F | != | F | = | F |
 
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-[VOLTAR](.)
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
