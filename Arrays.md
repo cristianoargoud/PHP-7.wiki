@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. O que é uma Array](#o-que-e-uma-array)
 
@@ -25,6 +25,8 @@
 [12. Arrays Multidimensionais](#arrays-multidimensionais)
 
 [13. Arrays Constantes](#arrays-constantes)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
 
