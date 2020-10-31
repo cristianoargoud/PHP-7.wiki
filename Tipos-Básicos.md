@@ -14,6 +14,8 @@
 
 [7. Conversões do Tipo Booleano](#convers%C3%B5es-do-tipo-booleano)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
 ***
 
 ## Valores Literais
