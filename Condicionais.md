@@ -1,10 +1,12 @@
-# Escopo
+# Índice
 
 [1. Laço de condição IF, ELSE](#la%C3%A7o-de-condi%C3%A7%C3%A3o-if-se--else-sen%C3%83o)
 
 [2. Laço de condição ELSEIF encadeado](#la%C3%A7o-de-condi%C3%A7%C3%A3o-else-if-encadeado) 
 
 [3. Laço de condição SWITCH](#la%C3%A7o-de-condi%C3%A7%C3%A3o-switch) 
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
 
