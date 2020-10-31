@@ -4,6 +4,9 @@
 
 [2. Comentários de múltiplas linhas](#coment%C3%A1rios-de-m%C3%BAltiplas-linhas) 
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
+***
 
 # Comentários de uma linha
 Para comentar código em uma única linha utiliza-se as barras duplas `//` ou o simbolo de Hashtag `#`.
