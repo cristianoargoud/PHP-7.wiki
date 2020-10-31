@@ -3,7 +3,7 @@ Com a utilização desta tag é necessário utilizar o ponto e virgula `;` para 
 
 _Exemplo:_
 
-```
+```php
 <html>
 <head>
 </head>
@@ -22,7 +22,7 @@ Com a utilização de Short Tags não é necessário a utilização de ponto e v
 
 _Exemplo:_
 
-```
+```php
 <p>10 mais 10 é igual a <?= 10 + 10 ?></p>
 ```
 
@@ -30,7 +30,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 <?php
 echo 'Olá';
 echo '<small>';
@@ -41,4 +41,7 @@ echo '</small>';
 <?= "<div> Outra forma de me 'expressar'! </div>"  ?>
 ```
 
-[VOLTAR](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
