@@ -1,26 +1,62 @@
+# Escopo
+
+[1. O que é uma Array](#o-que-e-uma-array)
+
+[2. Formas de declarar uma array](#formas-de-declarar-uma-array) 
+
+[3. Declaração de uma Array Indexado](#declara%C3%A7%C3%A3o-de-uma-array-indexado) 
+
+[4. Inspecionando Array pelos índices](#inspecionando-array-pelos-indices)
+
+[5. Array como mapa](#arrays-como-mapa)
+
+[6. Inspecionando Array pelas chaves](#inspecionando-array-pelas-chaves)
+
+[7. Mesclando Arrays indexadas com Arrays de Mapa](#mesclando-arrays-indexadas-com-arrays-de-mapa)
+
+[8. Operação de soma com Arrays](#opera%C3%A7%C3%A3o-de-soma-com-arrays)
+
+[9. Interpolação de Arrays](#interpola%C3%A7%C3%A3o-de-arrays)
+
+[10. Removendo um elemento da Array](#removendo-um-elemento-da-array)
+
+[11 Realizando Merge em Array de Índices](#realizando-merge-em-array-de-%C3%ADndices)
+
+[12. Arrays Multidimensionais](#arrays-multidimensionais)
+
+[13. Arrays Constantes](#arrays-constantes)
+
+***
+
 ## O que e uma array?
 * Array é uma estrutura que a partir de uma única variável você consegue acessar vários valores.
 * Uma array armazena um conjunto de elementos, estes elementos podem ser de tipos diferentes: String, Float, Boolean, Inteiro, Objetos ou Array dentro de outro Array.
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Formas de declarar uma Array.
 * Existem duas formas de declarar uma array, usando parenteses `( )` ou usando conchetes `[ ]`:
 
 _Exemplo:_
 
-```
+```php
 $exemplo1 = Array (0, 1, 2);  //Exemplo utilizando Parenteses 
 $exemplo2 = [0, 1, 2];        //Exemplo utilizando conchetes
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Declaração de uma Array Indexado.
 
 _Exemplo:_
 
-```
+```php
 $lista = array(1, 2, 3.4, "texto");
 var_dump($lista); //  array(4) { [0]=> int(1)    [1]=> int(2)    [2]=> float(3.4)    [3]=> string(5) "texto" } 
 print_r($lista);  //   Array ( [0] => 1     [1] => 2     [2] => 3.4    [3] => texto ) 
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Inspecionando Array pelos Indices:
 * Os elementos de uma Array são inspecionados pelos uso de `[ ]` e o índice entre eles `[0]`.
@@ -28,7 +64,7 @@ print_r($lista);  //   Array ( [0] => 1     [1] => 2     [2] => 3.4    [3] => te
 
 _Exemplo:_
 
-```
+```php
 $lista = array(1, 2, 3.4, "texto");
 $lista[0] = 1234;  //Alterando o valor da Array
 print_r($lista); // Array ( [0] => 1234    [1] => 2    [2] => 3.4    [3] => texto )
@@ -39,12 +75,14 @@ echo $lista[3]; // Texto
 echo $lista[4]; // NULL  (Este índice não existe retornando Nulo) 
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Arrays como Mapa:
 * Para criar arrays como Mapa se utiliza o padrão `Chave => Valor` e uma virgula `,`  para separar os elementos.
 
 _Exemplo:_
 
-```
+```php
 $dados = array(
     "idade" => 25,
     "cor" => "verde",
@@ -53,22 +91,26 @@ $dados = array(
 print_r($dados); // Array ( [idade] => 25    [cor] => verde     [peso] => 49.8 ) 
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Inspecionando Array pelas chaves:
 
 _Exemplo:_
 
-```
+```php
 echo $dados["idade"];
 echo $dados["cor"];
 echo $dados["peso"];
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Mesclando Arrays Indexadas com Arrays de Mapa:
 * Dica: Não é aconselhável utilizar este método pois ele torna o código muito confuso!!!
 
 _Exemplo:_
 
-```
+```php
 $lista = array(
     "a",
     "cinco" => "b",
@@ -93,7 +135,7 @@ print_r($lista); // Array ( [0] => a
 
 _Exemplo:_
 
-```
+```php
 $lista[] = 'i';  //Adicionando um valor como índice
 $lista['vinte'] = 'j';  //Adicionando um valor como chave
 print_r($lista); // Array ( [0] => a
@@ -109,12 +151,14 @@ print_r($lista); // Array ( [0] => a
 
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Operação de Soma com Arrays:
 * Em caso de conflito o Array mais a esquerda tem preferência;
 
 _Exemplo:_
 
-```
+```php
 $dados1 = [
     "nome" => "Jose",
     "idade" => 28
@@ -133,13 +177,15 @@ print_r($dadosCompletos);  //Array (   [nome] = Jose
                            //      )
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Interpolação de Arrays:
 * Utiliza-se chaves `{ }` para interpolação de array.
 * As chaves podem ficar antes do simbolo de dolar `$` ou após.
 
 _Exemplo:_
 
-```
+```php
 $MinhaArray = [
     "nome" => "Jose",
     "idade" => 28
@@ -154,12 +200,14 @@ echo "{$MinhaArray['idade']}";  //28
 echo " ${MinhaArray['idade']}";  //28
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Removendo um elemento da Array:
 * Para remover um elemento da array utiliza-se a função unset():
 
 _Exemplo:_
 
-```
+```php
 $MinhaArray = [
     "nome" => "Jose",
     "idade" => 28
@@ -172,11 +220,13 @@ print_r($MinhaArray); //Array (   [idade] => 28
 unset($dadosCompletos); //Libera o array inteiro
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Realizando Merge em Array de índices:
 
 _Exemplo:_
 
-```
+```php
 $impares = [1, 3, 5, 7, 9];
 $pares = [0, 2, 4, 6, 8];
 $decimais = array_merge($pares, $impares);
@@ -187,13 +237,14 @@ sort($decimais);
 print_r($decimais);    //Array ( [0] => 0 [1] => 1 [2] => 2 [3] => 3 [4] => 4 [5] => 5 [6] => 6 [7] => 7 [8] => 8 [9] => 9 )
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Arrays Multidimensionais:
 * Definindo arrays Multidimensionais:
 
 _Exemplo:_
 
-```
+```php
 $dados = [
     [
         "nome" => "Roberto",
@@ -222,7 +273,7 @@ print_r($dados); // Array (
 
 _Exemplo:_
 
-```
+```php
 echo $dados[0]['idade']; // 26
 echo $dados[1]['idade']; // 25
 ```
@@ -231,7 +282,7 @@ echo $dados[1]['idade']; // 25
 
 _Exemplo:_
 
-```
+```php
 $dados[] = [
     "nome" => "Florinda",
     "idade" => 30,
@@ -244,7 +295,7 @@ echo $dados[2]['idade']; //30
 
 _Exemplo:_
 
-```
+```php
 $dados[2]["vizinho"] = "Chaves";
 print_r($dados[2]);  //Array ( [nome] => Florinda 
                      //        [idade] => 30 
@@ -256,7 +307,7 @@ print_r($dados[2]);  //Array ( [nome] => Florinda
    * Elementos removidos de uma array de índice não são reordenados.
 _Exemplo:_
 
-```
+```php
 unset($dados[1]); 
 print_r($dados);  // Array ( [0] => Array ( [nome] => Roberto 
                   //                        [idade] => 26 
@@ -268,12 +319,14 @@ print_r($dados);  // Array ( [0] => Array ( [nome] => Roberto
                   //       ) 
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Arrays Constantes
 * Arrays constantes não podem ter seus valores alterados.
 
 _Exemplo:_
 
-```
+```php
 //Arrays de Indices
 const FRUTAS = array('Laranja', 'Abacaxi');
 echo FRUTAS[0]; // Laranja
@@ -287,6 +340,6 @@ define('CIDADES', array('Belo Horizonte', 'Recife'));
 echo CIDADES[1]; //Recife
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-
-[VOLTAR](.)
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
