@@ -16,6 +16,8 @@
 
 [8. Função do Usuário para manipular erros](#fun%C3%A7%C3%A3o-do-usu%C3%A1rio-para-manipular-erros)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
 ***
 
 ## Hierarquia de erros no PHP
