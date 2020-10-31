@@ -1,11 +1,22 @@
+# Escopo
+
+[1. Comentários de uma linha](#coment%C3%A1rios-de-uma-linha)
+
+[2. Comentários de múltiplas linhas](#coment%C3%A1rios-de-m%C3%BAltiplas-linhas) 
+
+
 # Comentários de uma linha
 Para comentar código em uma única linha utiliza-se as barras duplas `//` ou o simbolo de Hashtag `#`.
 
 _Exemplo:_
 
-`// echo "Estou no PHP";`
+```php
+// echo "Estou no PHP";
 
-`# echo "Estou no PHP";`
+# echo "Estou no PHP";
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 
 # Comentários de múltiplas linhas
@@ -13,7 +24,7 @@ Para comentar código em várias linhas utiliza-se para iniciar o comentário `/
 
 _Exemplo:_
 
-```
+```php
 /*
     Multiplas Linhas
     Linha 2
@@ -21,5 +32,6 @@ _Exemplo:_
 */
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-[VOLTAR](.)
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
