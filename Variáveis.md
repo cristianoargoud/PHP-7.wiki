@@ -1,10 +1,24 @@
+# Escopo
+
+[1. Declaração de Variáveis](#declara%C3%A7%C3%A3o-de-vari%C3%A1veis)
+
+[2. Atribuições de Variáveis](#atribui%C3%A7%C3%B5es-de-vari%C3%A1veis) 
+
+[3. Interpolação de Variáveis](#interpola%C3%A7%C3%A3o-de-vari%C3%A1veis) 
+
+[4. Variáveis Variáveis](#vari%C3%A1veis-vari%C3%A1veis)
+
+[5. Variáveis por Referência](#vari%C3%A1veis-por-refer%C3%AAncia)
+
+***
+
 ## Declaração de Variáveis
 
 As variáveis do PHP iniciam com o simbolo de dolar `$`.
 
 _Exemplo:_
 
-```
+```php
 <?php
    $numeroA = 13;
    echo var_dump($numeroA);   // int(13)
@@ -14,7 +28,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 <?php
    $a = 3;
    $b = 16;
@@ -26,7 +40,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 <?php
    $a = 3;
    $b = 16;
@@ -40,7 +54,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 <?php
    $variavel = 10;
    $variavel = "Agora sou uma string!";
@@ -54,7 +68,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 <?php
    // Nomes de variável
    $var = 'valida';
@@ -88,6 +102,8 @@ Para maiores informações acessar o link [Variáveis pré-definidas](https://ww
 | $http_response_header | Cabeçalhos de resposta HTTP
 | $argc | O número de argumentos passados para o script
 | $argv | Array de argumentos passados para o script
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Atribuições de Variáveis:
 Para `atribuir` um valor a uma variável utiliza-se o simbolo igual `=`.
@@ -135,13 +151,15 @@ Para atribuir por `Potência` utiliza-se o simbolo `**=`.
 
 * Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Interpolação de Variáveis:
 Para interpolar uma variável utiliza-se as aspas duplas `"`.
 No valor das variáveis é aconselhável utilizar chaves `{ }`.
 
 _Exemplo 1:_
 
-```
+```php
 <?php
    $numero = 10;
    echo "A sua nota é: $numero";    //A sua nota é: 10
@@ -149,7 +167,7 @@ _Exemplo 1:_
 
 _Exemplo 2:_
 
-```
+```php
 <?php
    $objeto = 'caneta';
    echo "<br>Eu tenho 5 $objetos";   //Eu tenho 5
@@ -157,13 +175,15 @@ _Exemplo 2:_
    echo "<br>Eu tinha 5 { $objeto}s mas perdi 3 {$objeto }s";  //Eu tinha 5 { caneta}s mas perdi 3 canetas
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Variáveis Variáveis:
 As vezes, é conveniente possuir variáveis com nomes variáveis. Isto é, o nome de uma variável que pode ser definido e utilizado dinamicamente. Uma variável normal é definida com uma instrução como:
 
 
 _Exemplo 1:_
 
-```
+```php
 <?php
 
 $a = 'valorA';
@@ -177,12 +197,14 @@ $vish = 'eita!!!!';
 echo "$epa {$$epa} {$$$epa}"; //opa vish eita!!!
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Variáveis por Referência:
 Valores por referência aproveitam o mesmo espaço reservado de uma variável já existente: 
 
 _Exemplo 1:_
 
-```
+```php
 <?php
 $variavel = 'valor inicial';
 
@@ -199,7 +221,8 @@ $variavelReferencia = 'mesma referencia';
 
 echo $variavel;  // mesma referencia
 echo $variavelReferencia; //mesma referencia
-
 ```
 
-[VOLTAR](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
