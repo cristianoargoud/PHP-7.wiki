@@ -1,4 +1,4 @@
-# Construtores ou Palavras Reservadas
+## Construtores ou Palavras Reservadas
 
 O PHP possui palavras que são utilizadas para executar recursos da linguagem. Essas palavras são chamadas de construtores ou palavras reservadas. Elas são usadas para realizar importantes tarefas da linguagem e não podem ser usadas para nomear recursos do projeto.
 
@@ -21,6 +21,6 @@ return | static | switch | throw | trait (a partir do PHP 5.4)
 try | unset() | use | var | while
 xor | yield (a partir do PHP 5.5) | | |
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-
-   [VOLTAR](.)
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-avan%C3%A7ado)
