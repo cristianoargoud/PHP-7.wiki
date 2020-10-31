@@ -1,3 +1,13 @@
+# Escopo
+
+[1. Constantes](#constantes)
+
+[2. Constantes Mágicas](#constantes-m%C3%A1gicas) 
+
+***
+
+## Constantes
+
 Constantes são variáveis que não podem ser alteradas, segue algumas regras para criação de constantes:
 
 * Utilize a função `define()`.
@@ -6,7 +16,7 @@ Constantes são variáveis que não podem ser alteradas, segue algumas regras pa
 
 _Exemplo:_
 
-```
+```php
 define('TAXA_DE_JUROS', 5.9);
 echo TAXA_DE_JUROS;
 ```
@@ -17,7 +27,7 @@ echo TAXA_DE_JUROS;
 
 _Exemplo:_
 
-```
+```php
 const NOVA_TAXA = 2.5;
 echo NOVA_TAXA;
 ```
@@ -26,7 +36,7 @@ echo NOVA_TAXA;
 
  _Exemplo:_
 
-```
+```php
 $valorVariavel = 2.8;
 define('NOVISSIMA_TAXA', $valorVariavel);
 echo NOVISSIMA_TAXA;
@@ -40,4 +50,6 @@ Há nove constantes mágicas, que mudam dependendo de onde são utilizadas. Por 
 
 Acesse o link [Constantes Mágicas](https://www.php.net/manual/pt_BR/language.constants.predefined.php) para maiores detalhes:
 
-[VOLTAR](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
