@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. Declaração de Variáveis](#declara%C3%A7%C3%A3o-de-vari%C3%A1veis)
 
