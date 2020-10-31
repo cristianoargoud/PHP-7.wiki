@@ -42,6 +42,8 @@ define('NOVISSIMA_TAXA', $valorVariavel);
 echo NOVISSIMA_TAXA;
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Constantes Mágicas
 
 O PHP fornece um grande número de [constantes predefinidas](https://www.php.net/manual/pt_BR/reserved.constants.php) para qualquer script que execute. A maioria dessas constantes, entretanto, são criadas por várias extensões, e estarão presentes somente quando essas extensões estiverem disponíveis, tanto por carregamento dinâmico quanto por compilação direta.
