@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. Laço While](#la%C3%A7o-while)
 
@@ -9,6 +9,8 @@
 [4. Laço For](#la%C3%A7o-for)
 
 [5. Laço Foreach](#la%C3%A7o-foreach)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
 
