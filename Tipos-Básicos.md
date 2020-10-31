@@ -1,13 +1,30 @@
+# Escopo
+
+[1. Definição de uma Classe, Atributos e Métodos](#defini%C3%A7%C3%A3o-de-uma-classe-atributos-e-m%C3%A9todos)
+
+[2. Construtor e Destrutor](#construtor-e-destrutor) 
+
+[3. Herança](#heran%C3%A7a) 
+
+[4. Visibilidades](#visibilidades)
+
+[5. Membros Estáticos](#membros-est%C3%A1ticos)
+
+[6. Interface](#interface)
+
+***
+
 ## Valores Literais
 
 No PHP é possível fazer operações diretamente nos valores.
 
 _Exemplo:_
 
+```php
+  echo  1 + 2.3;
 ```
-<?php
-   echo  1 + 2.3;
-```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Valores Inteiros
 
@@ -15,8 +32,7 @@ No PHP existe apenas um tipo de valor inteiro.
 
 _Exemplo:_
 
-```
-<?php
+```php
    echo  11;
    echo '<br>';
    //Comando que que inspeciona um valor no PHP
@@ -25,17 +41,18 @@ _Exemplo:_
    //Constante com os valores Máximo e Mínimo para o tipo Inteiro
    echo PHP_INT_MAX, '<br>';
    echo PHP_INT_MIN, '<br>';
-
 ```
 
 _Saída de Tela:_
 
-```
+```php
 11
 int(11)
 2147483647
 -2147483648
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Valores Tipo Flutuante
 
@@ -43,8 +60,7 @@ No PHP existe apenas um tipo de valor flutuante.
 
 _Exemplo:_
 
-```
-<?php 
+```php
 echo 1.1, '<br>';
 var_dump(1.0);
 echo '<br>';
@@ -54,12 +70,14 @@ echo PHP_FLOAT_MIN, '<br>';
 
 _Saída de Tela:_
 
-```
+```php
 1.1
 float(1)
 1.7976931348623E+308
 2.2250738585072E-308
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Tipo String
 
@@ -67,8 +85,7 @@ No PHP as strings podem ser declaradas com aspas simples ` ' `ou aspas duplas ` 
 
 _Exemplo:_
 
-```
-<?php
+```php
    echo 'Eu sou uma string';
    echo '<br>';
    var_dump("Eu também");
@@ -76,10 +93,12 @@ _Exemplo:_
 
 _Saída de Tela:_
 
-```
+```php
 Eu sou uma string
 string(10) "Eu também"
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Concatenação 
 
@@ -87,8 +106,7 @@ No PHP para concatenar (unir) valores se utiliza o ponto `.`.
 
 _Exemplo:_
 
-```
-<?php
+```php
    //concatenação com aspas simples e aspas duplas
    echo("Nós também" . ' somos' . '<br>');
    //concatenação de string e valores
@@ -97,6 +115,8 @@ _Exemplo:_
    echo "'Teste' " . '"Teste" ' . '\'Teste\' ' . "\"Teste\" " . "\\";
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Tipo Booleano 
 
 No PHP é utilizado dois valores booleanos  Verdadeiro `True` e Falso `False`.
@@ -104,24 +124,24 @@ No PHP é possível converter outros tipos de valores para verdadeiro ou falso.
 
 _Exemplo:_
 
-```
-<?php
+```php
    echo '<br>' . var_dump(true);
    echo '<br>' . var_dump(False);
 ```
 
 _Saída de Tela:_
 
-```
+```php
 bool(true)
 bool(false)
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Conversões do tipo Booleano 
 
 _Segue as regras:_
-```
-<?php
+```php
    echo '<br>' . var_dump((bool) 0); // apenas zero é false
    echo '<br>' . var_dump((bool) 20); //Outros números verdadeiro
    echo '<br>' . var_dump((bool) -1); //Valores negativos verdadeiro
@@ -134,5 +154,6 @@ _Segue as regras:_
    echo '<br>' . var_dump((bool) "false"); //verdadeiro
 ```
 
-[VOLTAR](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
