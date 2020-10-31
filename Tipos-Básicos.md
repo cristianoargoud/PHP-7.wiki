@@ -1,16 +1,18 @@
 # Escopo
 
-[1. Definição de uma Classe, Atributos e Métodos](#defini%C3%A7%C3%A3o-de-uma-classe-atributos-e-m%C3%A9todos)
+[1. Valores Literais](#valores-literais)
 
-[2. Construtor e Destrutor](#construtor-e-destrutor) 
+[2. Valores Inteiros](#valores-inteiros) 
 
-[3. Herança](#heran%C3%A7a) 
+[3. Valores Tipo Flutuante](#valores-tipo-flutuante) 
 
-[4. Visibilidades](#visibilidades)
+[4. Tipo String](#tipo-string)
 
-[5. Membros Estáticos](#membros-est%C3%A1ticos)
+[5. Concatenação](#concatena%C3%A7%C3%A3o)
 
-[6. Interface](#interface)
+[6. Tipo Booleano](#tipo-booleano)
+
+[7. Conversões do Tipo Booleano](#convers%C3%B5es-do-tipo-booleano)
 
 ***
 
