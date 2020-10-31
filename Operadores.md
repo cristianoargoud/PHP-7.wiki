@@ -1,4 +1,4 @@
-# Escopo
+# Índice
 
 [1. Operadores Aritméticos](#operadores-aritm%C3%A9ticos)
 
