@@ -12,6 +12,8 @@
 
 [6. Tabela Verdade](#tabela-verdade)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
 ***
 
 # Operadores Aritméticos
