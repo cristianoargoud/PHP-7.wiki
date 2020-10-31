@@ -4,8 +4,7 @@ As principais características de sintaxe da linguagem PHP são:
 
 _Exemplo:_
 
-```
-<?php
+```php
  echo "Exemplo de utilização de ponto e vírgula";
 ```
 
@@ -14,7 +13,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```php
 if ($a > $b) {
     echo "Realmente A é maior do que B <br>";
 }
@@ -25,9 +24,11 @@ if ($a > $b) {
 
 _Exemplo:_
 
-```
+```php
 $a = 11;
 $b = 21;
 ```
 
-[Voltar](.)
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-avan%C3%A7ado)
