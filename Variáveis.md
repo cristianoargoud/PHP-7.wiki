@@ -147,6 +147,8 @@ Para atribuir por `Potência` utiliza-se o simbolo `**=`.
 
 * (Potência): `$numero **= 4;`  //256
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Atribuir um valor padrão caso a variável não seja setada
 
 * Atribuição padrão: `$valor = $variavelInexistente ?? 'valor default';`
