@@ -30,7 +30,7 @@ Escopo
 
 Item | Tópico | Descrição  | Link 
 -------------- | ------ | ------ | ------
-  01 | Orientação a Objetos | Sintaxe Básica | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Sintaxe-B%C3%A1sica) | 
+  01 | Orientação a Objetos | Definição de uma Classe Atributos e Métodos, Construtor e Destrutor, Herança, Visibilidades, Membros Estáticos, Interface, Classe Abstrata, Modificador Final, Traits, Conflitos de Traits, Métodos Mágicos, Polimorfismo | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Orienta%C3%A7%C3%A3o-a-Objetos) | 
 
 
   [VOLTAR AO REPOSITÓRIO](https://github.com/cristianoargoud/PHP-7)
