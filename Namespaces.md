@@ -1,6 +1,6 @@
 # Índice
 
-[1. Estrutura Básica de um NameSpace(#estrutura-b%C3%A1sica-de-um-namespace)
+[1. Estrutura Básica de um NameSpace](#estrutura-b%C3%A1sica-de-um-namespace)
 
 [2. Sub-NameSpaces](#sub-namespaces) 
 
