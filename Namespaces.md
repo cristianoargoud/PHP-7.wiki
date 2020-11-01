@@ -1,22 +1,14 @@
 # Índice
 
-[1. Operadores Aritméticos](#operadores-aritm%C3%A9ticos)
+[1. Estrutura Básica de um NameSpace(#estrutura-b%C3%A1sica-de-um-namespace)
 
-[2. Operador de Concatenação](#operador-de-concatena%C3%A7%C3%A3o) 
+[2. Sub-NameSpaces](#sub-namespaces) 
 
-[3. Operadores de Comparação](#operadores-de-compara%C3%A7%C3%A3o) 
-
-[4. Operadores Lógicos](#operadores-l%C3%B3gicos)
-
-[5. Operador Ternário](#operador-tern%C3%A1rio)
-
-[6. Tabela Verdade](#tabela-verdade)
+[3. Use / As](#use--as) 
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
 ***
-
-
 
 ## Estrutura Básica de um Namespace
 * Um dos principais objetivos de se utilizar **Namespaces** é evitar conflitos com a API do PHP, com a aplicação e biblioteca de terceiros.
@@ -77,6 +69,8 @@ echo \outro_contexto\constante4 . '<br>';
  echo \strpos('Texto genérico para busca','busca') . '<br>';
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Sub-Namespaces
 
 _Exemplo:_
@@ -99,6 +93,8 @@ echo constante . '<br>';
 echo constant('\\' . 'App' . '\constante') . '<br>';
 echo \App\constante . '<br>';
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Use / As
 * A palavra `use` é utilizada para se referir a uma informação em outra NameSpace
