@@ -1,8 +1,10 @@
-## Sessão
+## Básico sobre sessão
 * Para criar uma nova sessão utiliza-se a palavra `session_start()`.
 * **session_start()** permite que um arquivo utilize uma sessão já criada anteriormente reaproveitando as variáveis desta sessão.
 * A palavra `$_SESSION[]` permite criar variáveis dentro da sessão iniciada com **session_start()**.
-* A palavra `session_destroy()` destrói a sessão atual.
+* A palavra `session_destroy()` destrói os dados registrados da sessão atual.
+
+## Criando uma Sessão
 
 _Exemplo arquivo: **basico_sessao.php**_
 
@@ -27,6 +29,8 @@ echo '<br>';
     <a href="/sessao/basico_sessao_limpar.php">Limpar Sessão</a>
 </p>
 ```
+
+## Alterando dados de uma Sessão
 
 _Exemplo arquivo: **basico_sessao_alterar.php**_
 
@@ -59,6 +63,8 @@ if(!$_SESSION['email']) {
 </p>
 ```
 
+## Limpando uma Sessão
+
 _Exemplo arquivo: **basico_sessao_limpar.php**_
 
 ```php
@@ -66,7 +72,7 @@ _Exemplo arquivo: **basico_sessao_limpar.php**_
 //Permite ao arquivo utilizar a sessão
 session_start();
 
-//Destroi a sessão atual
+//Destrói todos os dados registrados em uma sessão
 session_destroy();
 ?>
 
@@ -75,4 +81,32 @@ session_destroy();
     Basico Sessão
     </a>
 </p> 
+```
+
+## Gerando novo Id para a sessão
+* A palavra `session_id()` seta uma sessão ou retorna o `id` da sessão atual.
+* A palavra `session_regenerate_id()` gera uma nova ID para a sessão atual.
+
+_Exemplo:_
+
+```php
+<?php
+//Permite a utilização da sessão
+session_start();
+//O Id da Sessão Atual
+echo session_id();
+
+//Aponta a variável 
+$contador = &$_SESSION['contador'];
+$contador = $contador ? $contador + 1 : 1;
+echo '<br>' . $_SESSION['contador'];
+
+//Gera um Novo Id de sesão
+if($_SESSION['contador'] >= 8) {    
+    //Novo Id sem destruir a sessão atual
+    session_regenerate_id();   
+    
+    //Destrói a sessão e zera o contador 
+    session_destroy();
+}
 ```
