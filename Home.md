@@ -22,6 +22,7 @@ Item | Tópico | Descrição  | Link
   14 | Includes | Usando o Include, Usando Include em Função, Require vs Include, Include/Require vs Return, Include/Require Once | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Includes) | 
   15 | NameSpaces | Estrutura Básica de um Namespace, Sub-Namespaces, Use / As | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Namespaces) | 
   16 | Sessão & Cookie | Básico sobre Sessão, Criando uma Sessão, Alterando dados de uma Sessão, Limpando uma Sessão, Gerando novo Id para a sessão, Gerenciando Cookie | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Sess%C3%A3o-&-Cookie) | 
+  17 | Tratamento de Datas | Definindo informações Locais, Tempo em Segundos, Formatação da Data Atual, Formatação da Data e Hora, Formatação Data e Hora formato Linux, Criando DateObject, Definindo o TimeZone | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Tratamento-de-Datas) | 
 
 
 ## PHP Avançado
