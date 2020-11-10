@@ -10,7 +10,7 @@
 
 [5. Gerando novo ID para a Sessão](#gerando-novo-id-para-a-sess%C3%A3o) 
 
-[3. Use / As](#use--as) 
+[6. Gerenciando Cookie](#gerenciando-cookie) 
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
@@ -150,9 +150,6 @@ setcookie('usuario', $usuario['nome'], $exp);
 //Redireciona para a página principal
 header('Location: index.php');
 ```
-
-[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
-
 
 ### Excluindo um Cookie
 _Exemplo: logout.php_
