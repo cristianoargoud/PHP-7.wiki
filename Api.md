@@ -69,3 +69,85 @@ $datafixa = mktime(15, 30, 50, 1, 25, 1975);
 echo strftime('%A, %d de %B de %Y - %H:%M:%S', $datafixa) ;   //sábado, 25 de janeiro de 1975 - 15:30:50
 ```
 
+## Criando DateObject
+* Criando um objeto do Tipo DateTime
+
+_Exemplo:_
+
+```php
+$agora = new DateTime();
+```
+
+### Formatando data com DateObject
+
+_Exemplo:_
+
+```php
+//Método formatação de data 
+$formatoData1 = 'D, d \d\e M \d\e Y';
+$agora = new DateTime();
+echo $agora->format($formatoData1) ; //Tue, 10 de Nov de 2020
+```
+
+### Método GetTimestamp
+
+_Exemplo:_
+
+```php
+$formatoData2 = '%A, %d de %B de %Y';
+$agora = new DateTime();
+echo strftime($formatoData2, $agora->getTimestamp()) ; //terça-feira, 10 de novembro de 2020
+```
+
+### Data para a próxima semana com DateObject
+
+_Exemplo:_
+
+```php
+$formatoData2 = '%A, %d de %B de %Y';
+$amanha = new DateTime('+2 week');
+echo strftime($formatoData2, $amanha->getTimestamp()) ; //terça-feira, 24 de novembro de 2020
+```
+
+### Formatação com Data Fixa
+
+_Exemplo:_
+
+```php
+$formatoDataHora = '%A, %d de %B de %Y - %H:%M:%S';
+$dataFixa = new DateTime('1975-01-25 15:30:50');
+echo strftime($formatoDataHora, $dataFixa->getTimestamp()) ;  //sábado, 25 de janeiro de 1975 - 15:30:50
+```
+
+### Adicionando 1 dia com o método Modify()
+
+_Exemplo:_
+
+```php
+$formatoDataHora = '%A, %d de %B de %Y - %H:%M:%S';
+$dataFixa = new DateTime('1975-01-25 15:30:50');
+$dataFixa->Modify('+1 day');
+echo strftime($formatoDataHora, $dataFixa->getTimestamp()); //domingo, 26 de janeiro de 1975 - 15:30:50
+```
+
+### Setando data pelo Objeto setDate()
+
+_Exemplo:_
+
+```php
+$formatoDataHora = '%A, %d de %B de %Y - %H:%M:%S';
+$agora = new DateTime();
+$agora->setDate(2000, 5, 20);
+echo strftime($formatoDataHora, $agora->getTimestamp()) ; //sábado, 20 de maio de 2000 - 21:35:46
+```
+
+## Definindo o TimeZone
+
+_Exemplo:_
+
+```php
+$tz = new DateTimeZone('America/Sao_Paulo');
+$agora = new DateTime(null, $tz);
+echo $agora->format('d/M/Y H:i:s');
+```
+
