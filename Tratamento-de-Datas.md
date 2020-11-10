@@ -1,16 +1,18 @@
 # Índice
 
-[1. Básico sobre Sessão](#b%C3%A1sico-sobre-sess%C3%A3o)
+[1. Definindo informações Locais](#definindo-informa%C3%A7%C3%B5es-locais)
 
-[2. Criando uma Sessão](#criando-uma-sess%C3%A3o) 
+[2. Tempo em Segundos](#tempo-em-segundos) 
 
-[3. Alterando dados de uma Sessão](#alterando-dados-de-uma-sess%C3%A3o) 
+[3. Formatação da Data Atual](#formata%C3%A7%C3%A3o-da-data-atual) 
 
-[4. Limpando uma Sessão](#limpando-uma-sess%C3%A3o) 
+[4. Formatação da Data e Hora](#formata%C3%A7%C3%A3o-da-data-e-hora) 
 
-[5. Gerando novo ID para a Sessão](#gerando-novo-id-para-a-sess%C3%A3o) 
+[5. Formatação Data e Hora formato Linux](#formata%C3%A7%C3%A3o-data-e-hora-formato-linux) 
 
-[6. Gerenciando Cookie](#gerenciando-cookie) 
+[6. Criando DateObject](#criando-dateobject) 
+
+[7. Definindo o TimeZone](#definindo-o-timezone) 
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
 
