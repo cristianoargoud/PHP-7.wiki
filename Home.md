@@ -21,8 +21,7 @@ Item | Tópico | Descrição  | Link
   13 | Tratamento de Erros | Hierarquia de erros no PHP, Try / Catch, Criando Exceptions, Criando Erros Personalizados por Exception, Mostrar erros na tela, Não Mostrar erros na tela, Filtrar os Erros na tela, Função do usuário para manipular erros | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Tratamento-de-Erros) | 
   14 | Includes | Usando o Include, Usando Include em Função, Require vs Include, Include/Require vs Return, Include/Require Once | [Seguir](https://github.com/cristianoargoud/PHP/wiki/Includes) | 
   15 | NameSpaces | Estrutura Básica de um Namespace, Sub-Namespaces, Use / As | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Namespaces) | 
-  16 | Sessão & Cookie | Básico sobre Sessão, Criando uma Sessão, Alterando dados de uma Sessão, Limpando uma Sessão, Gerando novo Id para a sessão, Gerenciando Cookie
- | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Sess%C3%A3o-&-Cookie) | 
+  16 | Sessão & Cookie | Básico sobre Sessão, Criando uma Sessão, Alterando dados de uma Sessão, Limpando uma Sessão, Gerando novo Id para a sessão, Gerenciando Cookie | [Seguir](https://github.com/cristianoargoud/PHP-7/wiki/Sess%C3%A3o-&-Cookie) | 
 
 
 ## PHP Avançado
