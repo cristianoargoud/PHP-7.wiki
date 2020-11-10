@@ -1,4 +1,23 @@
-## Básico sobre sessão
+# Índice
+
+[1. Básico sobre Sessão](#b%C3%A1sico-sobre-sess%C3%A3o)
+
+[2. Criando uma Sessão](#criando-uma-sess%C3%A3o) 
+
+[3. Alterando dados de uma Sessão](#alterando-dados-de-uma-sess%C3%A3o) 
+
+[4. Limpando uma Sessão](#limpando-uma-sess%C3%A3o) 
+
+[5. Gerando novo ID para a Sessão](#gerando-novo-id-para-a-sess%C3%A3o) 
+
+[3. Use / As](#use--as) 
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
+***
+
+
+## Básico sobre Sessão
 * Para criar uma nova sessão utiliza-se a palavra `session_start()`.
 * **session_start()** permite que um arquivo utilize uma sessão já criada anteriormente reaproveitando as variáveis desta sessão.
 * A palavra `$_SESSION[]` permite criar variáveis dentro da sessão iniciada com **session_start()**.
@@ -29,6 +48,8 @@ echo '<br>';
     <a href="/sessao/basico_sessao_limpar.php">Limpar Sessão</a>
 </p>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Alterando dados de uma Sessão
 
@@ -63,6 +84,8 @@ if(!$_SESSION['email']) {
 </p>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Limpando uma Sessão
 
 _Exemplo arquivo: **basico_sessao_limpar.php**_
@@ -82,6 +105,7 @@ session_destroy();
     </a>
 </p> 
 ```
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Gerando novo Id para a sessão
 * A palavra `session_id()` seta uma sessão ou retorna o `id` da sessão atual.
@@ -110,3 +134,39 @@ if($_SESSION['contador'] >= 8) {
     session_destroy();
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Gerenciando *Cookie*
+
+### Criando um Cookie
+_Exemplo: login.php_
+
+```php
+//Tempo para expiração
+$exp = time() + 60 * 60 * 24 * 30;
+//Seta o Cookie "usuario" e define o tempo de expiração
+setcookie('usuario', $usuario['nome'], $exp);
+//Redireciona para a página principal
+header('Location: index.php');
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+
+### Excluindo um Cookie
+_Exemplo: logout.php_
+
+```php
+session_start();
+session_destroy();
+//Reseta o Cookie "usuario"
+unset($_COOKIE['usuario']);
+setcookie('usuario','');
+//Redireciona para a página de Login
+header('Location: login.php');
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
