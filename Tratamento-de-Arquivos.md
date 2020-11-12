@@ -58,3 +58,12 @@ if($_FILES && $_FILES['arquivo']) {
     }
 }
 ```
+### Códgo HTML para Upload
+
+```html
+<!-- enctype é o encode que permite suporte de arquivos -->
+<form action="" method="post"  enctype="multipart/form-data">
+<input name="arquivo"  type="file">
+<button>Enviar</button>
+</form>
+```
